@@ -1,15 +1,28 @@
 # Content notes
 
-Updated 28 September 2026
+Updated 30 November 2026
 
 ## Sources
 
 - The owner's existing English and Korean portfolio, GitHub profile and project repositories
+- [MSG CTF 2026 event record](https://msg-ctf.github.io/), the [platform and individual contribution record](https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/platform.md) and the [event-day billing record](https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/cloud-cost.md). The charge shown is after cloud credits on the competition day
+- The author's [MSG CTF 2026 CLOUD development journal](https://ialleejy.tistory.com/72) describes the ten contributors' cloud accounts, GKE node sizing and 33 Azure Windows VMs
+- The HTML entrance adapts the [event-day start finale](https://github.com/MSG-CTF/front-team/blob/45caadd02ea86a9015fa2eadb820d5f7fb341d0a/src/features/countdown/components/ContestCountdown.jsx), its [ten leaves and coordinates](https://github.com/MSG-CTF/front-team/blob/45caadd02ea86a9015fa2eadb820d5f7fb341d0a/src/features/countdown/utils/logoLeaves.js), and the [board's clockwise sweep](https://github.com/MSG-CTF/front-team/blob/45caadd02ea86a9015fa2eadb820d5f7fb341d0a/src/features/board/components/BoardScreen.module.css). The ground is the event's [board artwork](https://github.com/MSG-CTF/front-team/blob/45caadd02ea86a9015fa2eadb820d5f7fb341d0a/public/assets/board/bg-1920x1080-display.webp). The completed board is frame 22 of the [organizers' recording](https://msg-ctf.github.io/assets/motion/board-intro.mp4)
+- The cover pairs the [official logo](https://msg-ctf.github.io/assets/brand/event-logo.webp) and [plaza artwork](https://msg-ctf.github.io/assets/brand/hero-plaza.webp). The organizers provided the floor and scoreboard photographs. [Media credits](https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/asset-sources.md)
+- [APEX official exercise overview](https://cybersummit.kr/apex/introduction). The owner supplied the RT&GT group photograph and confirmed participation from 14 to 18 September 2026
+- Dates are Korean local dates. CODEGATE qualifiers ran on 28 March and ended at midnight. Its finals ran 23 and 24 July. [Event entry](https://ctftime.org/event/3131) · [Finals](https://ctftime.org/event/3292/) · [Ministry report](https://eiec.kdi.re.kr/policy/materialView.do?num=284664)
+- HACKTHEON qualifiers ran on 25 April, finals on 9 July and the problem review the morning of 10 July. The owner supplied the presentation credit. [HACKTHEON programme](https://www.hacktheon.org/y2026/) · [Competition schedule](https://hacktheon.org/y2026/p2/c2/)
+- The owner recorded Gyeongnam Technopark work on 13 and 14 July. The SECTOR competition date announced in Gimhae was 14 July. [Operating office](https://gntp-sector.kr/) · [Institutional announcement](https://www.pusan.ac.kr/kor/CMS/Board/Board.do?board_seq=1509368&mCode=MN095&mode=view)
+- The CCE qualifier and final took place on 22 August and 17 September. FIESTA's final took place on 3 October. The owner's FIESTA credit covers the final. [CCE](https://cybersummit.kr/cce/overview) · [FIESTA](https://www.fsec.or.kr/bbs/detail?bbsNo=12033&menuNo=69)
+- The owner dated ACDC qualifier authoring to 30 October. The KISA organizer notice lists 31 October as the online qualifier date. [Competition and organizer marks](../assets/competitions/README.md)
+- The owner's November 2026 event list for qualifier and final authoring, the HACKTHEON finals presentation and the second Smart City training session. Only the stage, role, field and supplied or established dates appear in the public record
+- [MengTo’s editorial grid reference](https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/agency-grid-layout-minimal) informed the type hierarchy, image placement and event rows
 - [Hacker Tracker / GnawLab at DEF CON 34 Demo Labs](https://info.defcon.org/defcon34/content/66504), including the August 7 and August 8 sessions and named presenters
 - [Hacker Tracker / ialleejy speaker profile](https://info.defcon.org/defcon34/people/67239), confirming ENKI affiliation, CODEGATE and HACKTHEON challenge authoring, and web, cloud and AI agent research topics
 - [DEF CON CTF Qualifier 2026 scoreboard](https://ctftime.org/event/3205/), listing The Seoul Sauna Shogunate in seventh place with 8,641 points
 - The owner's direct confirmation of DEF CON finals participation, Demo Labs presentation and graduation from Myongji University
-- The owner's direct confirmation on 28 September 2026 of CCE 2026 qualifier and finals Web challenge authorship as part of the ENKI WhiteHat role
+- The owner confirmed that CCE authorship was part of their ENKI WhiteHat role, with the November list identifying Web qualifiers and a Live Fire final
+- The owner confirmed Web challenge authorship for both the CODEGATE qualifier and the finals
 - [MSG-CTF organization](https://github.com/MSG-CTF), including the public frontend, backend, scheduler, broker, runtime, DevSecOps and monitoring repositories
 - [MSGCTF 2026 frontend logo](https://github.com/MSG-CTF/front-team/blob/1ee323c27cb4ce2fed99cb8a86abe6389761528d/public/assets/login/logo-cutout.png), used by the official login screen and copied unchanged for the current project
 - [Resource Broker provider inventory](https://github.com/MSG-CTF/resource-broker/blob/41f53e2502dff6e4c315431eec805151fdd89d6e/README.md) and [provider enum](https://github.com/MSG-CTF/resource-broker/blob/41f53e2502dff6e4c315431eec805151fdd89d6e/app/domain/enums.py), confirming AWS, Azure and GCP VM inventory and Kubernetes runtime support
@@ -18,7 +31,7 @@ Updated 28 September 2026
 - [Broker reservation contract](https://github.com/MSG-CTF/resource-broker/blob/41f53e2502dff6e4c315431eec805151fdd89d6e/docs/SCHEDULER_API.md) and [Scheduler operations](https://github.com/MSG-CTF/instance-scheduler/blob/38a05dd9b5311cb13ba1762035082c38d9599218/src/main/kotlin/kr/msgctf/scheduler/instance/service/InstanceOperationService.kt), used to distinguish candidate discovery, capacity holds, Runtime creation and subsequent commit
 - The owner's clarification that vendors means cloud providers, rather than event sponsors
 - Existing MSGCTF architecture and integration-review records, used to describe the owner's architecture, review and validation work
-- Previously published portfolio descriptions of Sealed Board, Phantompass and Observatory, including their event dates and deployment deliverables
+- Previously published CODEGATE and HACKTHEON qualifier dates and fields
 - [INC0GNITO official repository](https://github.com/Incognito-CTF/incognito-ctf.github.io), supplied by the owner, with the organizer table and qualifier/finals participation counts
 - [INC0GNITO finals challenge authors](https://github.com/Incognito-CTF/incognito-ctf.github.io/blob/main/docs/finals-challenges.md) and the qualifier challenge table, used to identify the owner's five Jeopardy/Web challenges and Live Fire Web contribution
 - [GitHub profile README](https://github.com/jongcoding/jongcoding), including the second MSG CTF event, MISC contributions and community tooling
@@ -33,19 +46,19 @@ Its authentication wall prevented direct profile review, so the relevant additio
 
 ## Editorial decisions
 
-- Lead with the owner's handle ialleejy, current work, contact links, DEF CON finals participation and the Demo Labs presentation
-- Keep the full Korean and English names below the primary handle and retain the real-name profile metadata
+- Lead with the original portrait and the owner's research in web zero-days, cloud service authentication and data access. The ENKI WhiteHat role precedes selected work. GnawLab uses the supplied Las Vegas stage photograph and links to the Demo Labs programme. The DEF CON CTF finalist credit appears under Awards and competitions before the collapsed project archive
+- Show both names in the opening profile. The local-language name is the primary heading and the handle remains in the site navigation
 - Separate the seventh-place qualifier result from finals participation without implying a finals ranking
 - Describe ENKI work through web and cloud security research, vulnerability analysis and research environment engineering
 - Separate Experience from Activities in both the page structure and navigation
-- Keep only ENKI WhiteHat under Experience, with INC0GNITO organizing and MJSEC leadership under Activities
+- Keep ENKI WhiteHat under Experience, MSG CTF and INC0GNITO under Competition operations, APEX RT&GT participation and MJSEC leadership under Activities, and the Smart City course under Teaching
 - Present military service separately after Background, preserving the service dates, responsibilities and supporting links
 - Keep CTF authorship in the named event credits rather than in the profile introduction or the general job summary
-- Present CCE 2026 as a concise Web challenge authorship line within ENKI WhiteHat, with the confirmed qualifier and finals scope and no individual challenge-name list
+- Link ENKI WhiteHat to the event record, where CCE has separate Web qualifier and Live Fire final credits
 - Preserve the earlier CCE participation records and 2025 write-up separately from 2026 authorship
 - Keep INC0GNITO's February to May 2026 community organizing and authorship separate from the ENKI role that started in March
 - Keep community work on GnawLab distinct from employer ownership
-- Mark MSGCTF Cloud Platform as a team project in development, with integration and operational validation ongoing
+- Describe the completed November event and the owner’s work on team coordination, integration, operational QA and event-day operations
 - Describe AWS, Azure and GCP as cloud providers with adapter implementations, without implying sponsorship, a formal partnership or completed production validation across every provider
 - Link the adapter implementation from the cloud-provider line, in addition to retaining the seven component repository links
 - Treat the MSGCTF image as a simplified responsibility diagram and KOTH as part of the current scope
@@ -53,9 +66,9 @@ Its authentication wall prevented direct profile review, so the relevant additio
 - Keep the earlier 2025 MSG CTF platform separate from the current cloud platform
 - Show Myongji University as graduated without inventing a graduation month or year
 - Retain DBREACH's documented start date without assuming a completion date
-- Preserve 68 of the original 69 external and evidence-image destinations verbatim and correct Watchdog's unavailable former URL to its verified current public repository
-- Keep every GitHub repository, website and documentation link visible by default
-- Reserve native disclosures for supplementary screenshots, materials and the complete MSGCTF role descriptions
+- Link public competition archives at the event level. Individual challenge titles, internal ratings and solve counts are outside the portfolio
+- Keep the featured repositories, development journal and billing record visible. Place supplementary links with their corresponding project or event record
+- Use native disclosures for the original MSGCTF design illustration, supplementary project materials and the complete service roles
 - Omit sentence-ending periods and decorative dots from both language pages
 - Restore the previous portfolio's MJSEC mentoring, seKUrity training, high-school graduation and additional competition participation in concise form
 - Show mentoring and study sessions with their original distinction, rather than implying that every topic was a mentoring assignment
@@ -104,10 +117,10 @@ Monitoring omits the previous full-trace backdrop so future samples are not visi
 The HELD and COMMITTED receipt states distinguish capacity reservation from successful Runtime creation
 
 Project headings use the original MSGCTF, GnawLab, WEAVE, INC0GNITO and MJSEC marks, with the ENKI WhiteHat wordmark in the employment section
-The current MSGCTF project uses the 2026 frontend's maple-leaf and mountain mark instead of the organization's older red avatar
-The PNG's colors and transparency are unchanged, with an SVG display viewport removing empty outer margins, while the 2025 archive retains its historical material
-The project introduction and preview sit side by side on desktop, reducing the vertical space devoted to MSGCTF
-The introduction retains its architecture, integration and lifecycle responsibilities, cloud-provider link and development scope
+The November case study pairs the full official autumn logo with the opening screen, cloud development journal and event-day billing record
+The opening uses the event artwork’s original transparency for the lettering, branch and ten leaves, with the light ink stored in each animation layer
+The event floor and scoreboard photographs are available below the case study. The 2025 operations entry retains its own logo and historical material
+The case study documents team contributions, GKE capacity, the Windows VM pool and event-day charges after credits
 Each scene uses a service name, a short action heading and the operation result, with detailed role descriptions available in the existing disclosure
 The repeated logo header and duplicate scene descriptions have been removed, while motion timing and all seven service links remain intact
 The compact layout stacks the introduction and preview on mobile without reducing body type sizes

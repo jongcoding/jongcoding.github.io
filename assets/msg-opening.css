@@ -1,0 +1,58 @@
+.opening-media { position: relative; }
+.opening-media :is(button,a)[hidden], .opening-stage[hidden] { display: none; }
+.opening-media:focus-within { outline: 2px solid var(--accent); outline-offset: 4px; }
+.opening-media .opening-control { padding: 0; }
+.opening-run, .opening-still-link { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 46px; padding: 8px 16px; background: transparent; color: #fff; font: 650 14px/1.4 var(--font-body); border: 0; text-decoration: none; cursor: pointer; }
+.opening-run::after, .opening-still-link::after { content: ""; position: absolute; inset: 0; }
+.opening-run:focus-visible, .opening-still-link:focus-visible { outline: none; }
+.opening-media:hover :is(.opening-label,.opening-still-link) { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.opening-media[data-state="playing"] .opening-play::after { width: 7px; height: 7px; border: 0; background: currentColor; margin: 0; }
+.opening-stage { position: absolute; inset: 0; overflow: hidden; container-type: inline-size; background: #211a15; }
+.msg-scene, .opening-stage .board-ground, .board-sweep, .board-ring, .board-dice, .board-complete, .opening-curtain, .opening-plaza { position: absolute; inset: 0; width: 100%; height: 100%; }
+.opening-stage img { display: block; pointer-events: none; }
+.opening-stage .board-ground, .board-ring, .board-dice, .board-complete { object-fit: cover; }
+.board-ring { mask-image: radial-gradient(ellipse 27% 36% at 48% 60%, transparent 56%, #000 64% 95%, transparent 100%); }
+.board-dice { clip-path: ellipse(5.8% 5.6% at 48.1% 57.9%); }
+.board-complete { opacity: 0; }
+.opening-media[data-state="done"] .board-complete { opacity: 1; }
+.opening-media[data-state="done"] .msg-scene > :not(.board-complete) { visibility: hidden; }
+.opening-curtain { display: grid; place-items: center; isolation: isolate; overflow: hidden; }
+.opening-plaza { object-fit: cover; object-position: center 44%; z-index: -2; }
+.opening-curtain::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(23 18 13 / 82%); }
+.maple-logo { position: relative; width: 42%; aspect-ratio: 770/571; filter: drop-shadow(0 0 .4cqw rgb(224 188 134 / 38%)); }
+.maple-logo img { position: absolute; height: auto; }
+.maple-branch { width: 100%; top: 0; left: 0; }
+.maple-lettering { width: 100%; top: 54.64%; left: 0; }
+.maple-leaf { transform-origin: 50% 85%; }
+.maple-particle { position: absolute; top: 60%; left: 50%; width: var(--size); aspect-ratio: 1; opacity: 0; clip-path: polygon(50% 5%,58% 23%,70% 17%,66% 36%,84% 32%,77% 46%,92% 53%,75% 61%,79% 72%,57% 67%,54% 80%,52% 97%,48% 97%,48% 80%,43% 67%,21% 72%,25% 61%,8% 53%,23% 46%,16% 32%,34% 36%,30% 17%,42% 23%); }
+.opening-flare { position: absolute; left: 50%; top: 56%; width: 68%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #ffe4b68c, #e0bc862e 34%, transparent 67%); opacity: 0; }
+
+@property --msg-sweep {
+  syntax: "<angle>";
+  initial-value: -8deg;
+  inherits: false;
+}
+.opening-media[data-state="playing"] .opening-curtain { animation: msg-curtain 720ms ease-in-out 1760ms both; }
+.opening-media[data-state="playing"] .maple-logo { animation: msg-logo-exit 520ms ease-in 1500ms both; }
+.opening-media[data-state="playing"] .maple-lettering { animation: msg-word-return 820ms ease-out both; }
+.opening-media[data-state="playing"] .maple-leaf { animation: msg-leaf-return 760ms ease-out var(--delay) both; }
+.opening-media[data-state="playing"] .maple-particle { animation: msg-scatter var(--duration) cubic-bezier(.12,.7,.3,1) var(--delay) both; }
+.opening-media[data-state="playing"] .opening-flare { animation: msg-flare 1500ms ease-out both; }
+.opening-media[data-state="playing"] .board-sweep { mask-image: conic-gradient(from 168deg at 48% 59.3%, #000 0deg var(--msg-sweep), transparent calc(var(--msg-sweep) + 6deg)); animation: msg-sweep 1500ms cubic-bezier(.55,.05,.35,1) 1800ms both; }
+.opening-media[data-state="playing"] .board-ring { animation: msg-settle 1700ms cubic-bezier(.2,.7,.2,1) 1800ms both; }
+.opening-media[data-state="playing"] .board-dice { animation: msg-dice 760ms ease-out 3260ms both; }
+.opening-media[data-state="playing"] .board-complete { animation: msg-board-finish 160ms linear 3930ms both; }
+@keyframes msg-leaf-return { from {opacity:0; transform:scale(.3) rotate(-28deg);} to {opacity:1; transform:none;} }
+@keyframes msg-word-return { from {opacity:0; transform:scale(1.1);} to {opacity:1; transform:none;} }
+@keyframes msg-scatter { 0% {opacity:0; transform:scale(.4);} 10% {opacity:1;} 70% {opacity:.9;} 100% {opacity:0; transform:translate(var(--dx),var(--dy)) rotate(var(--turn));} }
+@keyframes msg-flare { 0% {opacity:0; transform:translate(-50%,-50%) scale(.2);} 22% {opacity:1;} 100% {opacity:0; transform:translate(-50%,-50%) scale(1.25);} }
+@keyframes msg-logo-exit { from {opacity:1; transform:scale(1);} to {opacity:0; transform:scale(1.1);} }
+@keyframes msg-curtain { from {opacity:1;} to {opacity:0; visibility:hidden;} }
+@keyframes msg-sweep { from {--msg-sweep:-8deg;} to {--msg-sweep:368deg;} }
+@keyframes msg-settle { from {transform:translateY(1.6%) scale(.965);} to {transform:none;} }
+@keyframes msg-dice { from {opacity:0; filter:brightness(2.2);} 45% {opacity:1;} to {opacity:1; filter:none;} }
+@keyframes msg-board-finish { from {opacity:0;} to {opacity:1;} }
+.opening-media[data-paused="true"] .opening-stage * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) { .opening-stage * { animation: none !important; } }
+@media (max-width: 520px) { .opening-run, .opening-still-link { min-height: 42px; padding: 7px 12px; } }
+@media print { .opening-media .opening-control { display: none; } }

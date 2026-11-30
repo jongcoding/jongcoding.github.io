@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>ialleejy / 이종윤 / 보안 연구와 클라우드 플랫폼</title>
-  <meta name="description" content="ENKI WhiteHat 보안 연구자 이종윤의 포트폴리오 / DEF CON 34 CTF 결승 참가 및 Demo Labs 발표 / MSGCTF Cloud Platform 개발">
+  <title>ialleejy / 이종윤 / 웹 제로데이 연구와 클라우드 보안</title>
+  <meta name="description" content="ENKI WhiteHat 보안 연구자 이종윤의 포트폴리오. 웹 제로데이 취약점과 클라우드 서비스 간 인증, 데이터 접근 권한을 연구합니다.">
   <link rel="canonical" href="https://jongcoding.github.io/index_ko.html">
   <link rel="alternate" hreflang="en" href="https://jongcoding.github.io/">
   <link rel="alternate" hreflang="ko" href="https://jongcoding.github.io/index_ko.html">
   <link rel="alternate" hreflang="x-default" href="https://jongcoding.github.io/">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="ialleejy / 이종윤 / 보안 연구와 클라우드 플랫폼">
-  <meta property="og:description" content="ENKI WhiteHat 보안 연구자 이종윤의 포트폴리오 / DEF CON 34 CTF 결승 참가 및 Demo Labs 발표 / MSGCTF Cloud Platform 개발">
+  <meta property="og:title" content="ialleejy / 이종윤 / 웹 제로데이 연구와 클라우드 보안">
+  <meta property="og:description" content="ENKI WhiteHat 보안 연구자 이종윤의 포트폴리오. 웹 제로데이 취약점과 클라우드 서비스 간 인증, 데이터 접근 권한을 연구합니다.">
   <meta property="og:url" content="https://jongcoding.github.io/index_ko.html">
   <meta property="og:image" content="https://jongcoding.github.io/assets/profile.jpg">
   <meta property="og:image:alt" content="이종윤">
@@ -24,6 +24,10 @@
   <link rel="stylesheet" href="assets/portfolio.css?v=08ca866d40">
   <link rel="stylesheet" href="assets/portfolio-motion.css?v=6b5741100b">
   <link rel="stylesheet" href="assets/portfolio-platform.css?v=977d9ee5e8">
+  <link rel="stylesheet" href="assets/portfolio-studio.css?v=aeb5fb15aa">
+  <link rel="stylesheet" href="assets/msg-opening.css?v=2634f9a86b">
+  <script defer src="assets/msg-opening.js?v=4ee8736338"></script>
+  <script defer src="assets/portfolio-gallery.js?v=be3751ea73"></script>
   <script src="assets/portfolio-motion.js?v=1c24c998a8" defer></script>
 </head>
 <body id="top">
@@ -33,11 +37,24 @@
       <a class="wordmark" href="#top" aria-label="ialleejy">ialleejy</a>
       <div class="header-right">
         <nav class="nav" aria-label="주 메뉴">
-          <a href="#projects">프로젝트</a>
           <a href="#experience">경력</a>
+          <a href="#projects">프로젝트</a>
+          <a href="#fieldwork">ENKI 대회</a>
+          <a href="#operations">대학 연합</a>
           <a href="#activities">활동</a>
+          <a href="#teaching">강의</a>
           <a class="about-nav" href="#about">소개</a>
         </nav>
+        <details class="mobile-menu">
+          <summary>메뉴<span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="모바일 주 메뉴"><a href="#experience">경력</a>
+          <a href="#projects">프로젝트</a>
+          <a href="#fieldwork">ENKI 대회 출제 및 운영</a>
+          <a href="#operations">대학 연합 대회 운영</a>
+          <a href="#activities">활동</a>
+          <a href="#teaching">강의</a>
+          <a class="about-nav" href="#about">소개</a></nav>
+        </details>
         <nav class="language-switch" aria-label="언어">
           <a href="index.html" lang="en" hreflang="en" aria-label="English">EN</a>
           <a href="index_ko.html" lang="ko" hreflang="ko" aria-label="한국어" aria-current="page">KO</a>
@@ -46,59 +63,97 @@
     </div>
   </header>
   <main class="wrap" id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="intro-title">
-      <div class="hero-text">
-        <h1 id="intro-title">ialleejy</h1>
-        <p class="hero-identity">이종윤<span>Jong-Yun Lee</span></p>
-        <p class="hero-role">웹·클라우드 보안 연구자</p>
-        <p class="hero-copy">ENKI WhiteHat에서 웹·클라우드 보안을 연구하고 있습니다<br> 현재 MSGCTF Cloud Platform의 아키텍처 설계와 개발을 진행하고 있습니다</p>
+    <section class="profile-intro" aria-labelledby="intro-title">
+      <img class="profile-portrait" src="assets/profile.jpg" fetchpriority="high" width="413" height="531" alt="이종윤">
+      <div class="profile-identity">
+        <p class="profile-discipline">웹·클라우드 보안 연구자</p>
+        <h1 id="intro-title">이종윤</h1>
+        <p class="other-name" lang="en">Jong-Yun Lee</p>
+      </div>
+      <div class="profile-introduction">
+        <p class="profile-description">ENKI WhiteHat에서 웹 애플리케이션의 인증 로직을 분석해 제로데이 취약점을 찾습니다. 클라우드에서는 서비스 간 인증과 각 서비스의 데이터 접근 권한을 연구합니다</p>
         <div class="hero-links"><div class="link-row" aria-label="연락처와 프로필"><a href="https://github.com/jongcoding" target="_blank" rel="noopener noreferrer" aria-label="jongcoding GitHub" title="jongcoding GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>GitHub</span></a>
 <a href="https://www.linkedin.com/in/jongyun-lee-753747122/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="service-link"><img class="link-icon link-icon--linkedin" src="assets/brands/linkedin.png" alt="" width="16" height="16"><span>LinkedIn</span></a>
 <a href="https://ialleejy.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="블로그 / Tistory" class="service-link"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16"><span>블로그</span></a>
 <a href="mailto:ialleejy@gmail.com" aria-label="이메일 / ialleejy@gmail.com" class="service-link"><img class="link-icon link-icon--mail" src="assets/brands/mail.svg" alt="" width="16" height="16"><span>이메일</span></a></div></div>
       </div>
-      <figure class="portrait">
-        <img src="assets/profile.jpg" alt="이종윤 프로필 사진" width="413" height="531" fetchpriority="high">
-      </figure>
     </section>
 
-    <section class="highlights" aria-label="주요 이력">
-      <article id="defcon34">
-        <p class="eyebrow">2026</p>
-        <h2>DEF CON 34 <span>CTF 결승</span></h2>
-        <p>The Seoul Sauna Shogunate 팀으로 결승 출전</p>
-        <p class="highlight-note">예선 세계 7위 / 8,641점</p>
-        <div class="link-row" aria-label="관련 링크"><a href="https://ctftime.org/event/3205/" target="_blank" rel="noopener noreferrer" aria-label="예선 결과 / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>예선 결과</span></a>
-<a href="https://defcon.org/html/links/dc-ctf.html" target="_blank" rel="noopener noreferrer">DEF CON CTF</a></div>
-      </article>
-      <article id="demolabs">
-        <p class="eyebrow">2026</p>
-        <h2>DEF CON 34 <span>Demo Labs</span></h2>
-        <p>실제 침해 사례를 바탕으로 만든 AWS 보안 실습 환경</p>
-        <p class="highlight-note">8월 7일·8일 / Las Vegas Convention Center</p>
-        <div class="link-row" aria-label="관련 링크"><a href="https://info.defcon.org/defcon34/content/66504" target="_blank" rel="noopener noreferrer">Hacker Tracker 발표 정보</a>
-<a href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer">발표자 소개</a></div>
+    <section class="section career-strip" id="experience" aria-labelledby="experience-title">
+      <div class="career-date">
+        <h2 id="experience-title">경력</h2>
+        <p><time datetime="2026-03">2026.03</time> ~ 현재</p>
+      </div>
+      <article class="career-job" id="enki">
+        <div class="career-employer">
+          <img src="assets/brands/enki.svg" width="1278" height="582" alt="">
+          <div><h3><span class="sr-only">ENKI WhiteHat </span>보안 연구원</h3><p>콘텐츠팀</p></div>
+        </div>
+        <div class="career-focus">
+          <p>보안 대회의 문제 출제와 운영을 맡고, 웹 인증과 클라우드 권한을 연구합니다</p>
+          <details class="career-more">
+            <summary>담당 업무</summary>
+          <dl class="workstreams">
+            <div><dt>대회 출제 및 운영</dt><dd>보안 대회의 Web 문제를 설계·검수하고 예선과 본선 운영에 참여</dd></div>
+            <div><dt>클라우드·AI 에이전트 보안 연구</dt><dd>AWS Bedrock Agent와 RAG 지식 베이스, OIDC 인증 흐름, IAM 신뢰 정책을 중심으로 애플리케이션과 클라우드 사이의 신뢰 경계 연구</dd></div>
+            <div><dt>웹 보안과 취약점 연구</dt><dd>웹 애플리케이션의 구조와 인증 흐름을 분석하고 취약점이 발생하는 조건과 영향을 연구</dd></div>
+            <div><dt>보안 연구 환경 개발과 검증</dt><dd>Docker·Compose·Nginx 기반 연구 환경 구성, 취약점 재현 조건과 서비스 동작 검증, 연구 결과 문서화</dd></div>
+          </dl>
+          <a class="career-credit" href="#fieldwork">ENKI 대회 출제 및 운영 기록<span aria-hidden="true">↓</span></a>
+            <a class="career-credit" href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer">공개 발표자 소개 <span class="outward" aria-hidden="true">↗</span></a>
+          </details>
+        </div>
       </article>
     </section>
 
     <section class="section" id="projects" aria-labelledby="work-title">
-      <div class="section-heading"><h2 id="work-title">프로젝트</h2><p></p></div>
+      <div class="section-heading work-heading">
+        <h2 id="work-title">대표 프로젝트</h2>
+        <nav class="work-index" aria-label="대표 프로젝트 바로가기">
+          <a href="#msgctf">MSG CTF</a><a href="#detail-gnawlab">GnawLab</a><a href="#detail-weave">WEAVE</a><a href="#dbreach">DBREACH</a>
+        </nav>
+      </div>
       <article class="feature" id="msgctf">
-        <div class="feature-main">
-          <div class="feature-copy">
-            <div class="feature-summary">
-            <p class="project-meta"><span class="status">진행 중</span><span>2026</span></p>
-            <div class="project-brand"><svg class="brand-mark msgctf-mark" viewBox="231 321 792 581" aria-hidden="true" focusable="false"><image href="assets/brands/msgctf-2026.png" width="1254" height="1254"/></svg><h3>MSGCTF<br> <span>Cloud Platform</span></h3></div>
-            <p class="project-description">대회 운영과 문제 배포, 격리 인스턴스를 연결하는 멀티 클라우드 CTF 플랫폼</p>
-            <a href="https://github.com/MSG-CTF" target="_blank" rel="noopener noreferrer" aria-label="MSG-CTF / MSG-CTF GitHub" title="MSG-CTF GitHub" class="feature-link github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>MSG-CTF</span></a>
-            </div>
-            <dl class="contribution">
-              <div><dt>맡은 일</dt><dd>아키텍처 설계·서비스 연동 검토<br> 인스턴스 수명 관리·운영 검증</dd></div>
-              <div><dt>클라우드</dt><dd><a href="https://github.com/MSG-CTF/resource-broker/tree/staging/app/adapters" target="_blank" rel="noopener noreferrer" aria-label="AWS / Azure / GCP / MSG-CTF/resource-broker GitHub" title="MSG-CTF/resource-broker GitHub" class="github-link"><span>AWS / Azure / GCP</span></a></dd></div>
-              <div><dt>개발 범위</dt><dd>격리 환경 / CI/CD / 모니터링 / KOTH 채점</dd></div>
-            </dl>
+        <header class="msg-lead">
+          <div class="cloud-brief">
+            <p class="case-kicker"><img src="assets/msg-2026-wordmark.webp" width="783" height="571" alt="MSG CTF"><span><time datetime="2026-11-08">2026.11.08</time><br>플랫폼 PM</span></p>
+            <h3><span class="sr-only">MSG CTF 2026 </span>멀티클라우드,<br>클라우드 비용 <em>0원</em> 운영</h3>
+            <p class="brief-copy">75개 팀이 12시간 동안 경기했고, 당일 클라우드 사용료는 AWS·Azure·GCP 크레딧으로 모두 충당했습니다</p>
+            <div class="brief-actions"><a class="essay-link" href="https://ialleejy.tistory.com/72" target="_blank" rel="noopener noreferrer">클라우드 개발기 읽기 <span class="outward" aria-hidden="true">↗</span></a><a class="flow-link" href="#provisioning">격리 배포 흐름 <span aria-hidden="true">↓</span></a></div>
           </div>
-          <div class="feature-preview"><figure class="project-film film-msgctf platform-film" data-film="msgctf" data-state="ready" data-duration="24000">
+          <figure class="opening-media" data-opening>
+            <div class="opening-image">
+              <img src="assets/msg-2026-intro-poster.webp" srcset="assets/msg-2026-intro-small.webp 800w, assets/msg-2026-intro-poster.webp 1600w"
+                 sizes="(max-width: 760px) 94vw, (max-width: 1400px) 55vw, 722px" width="1600" height="900" alt="MSG CTF 2026 공식 로고와 가을 광장" loading="lazy">
+              <div class="opening-stage" aria-hidden="true" hidden></div>
+            </div>
+            <div class="opening-control">
+              <a class="opening-still-link" href="assets/msg-opening/board.webp"><span class="opening-play" aria-hidden="true"></span>참가자 보드 보기</a>
+              <button type="button" class="opening-run" hidden aria-describedby="opening-description"
+                data-play="경기 시작 연출 보기" data-loading="연출 불러오는 중" data-skip="완성된 보드 보기"
+                data-replay="다시 보기" data-return="로고로 돌아가기"
+                data-finished="보드 입장 연출이 끝났습니다"><span class="opening-play" aria-hidden="true"></span><span class="opening-label">경기 시작 연출 보기</span></button>
+            </div>
+            <figcaption class="sr-only" id="opening-description">공식 단풍 로고에 잎이 돋고, 장막이 걷히며 경기판이 START부터 시계 방향으로 나타납니다</figcaption>
+            <span class="sr-only" role="status" data-opening-status></span>
+          </figure>
+        </header>
+        <div class="cloud-notes">
+          <div><h4>클라우드 자원 통합</h4><p>10명이 제공한 계정을 연결해 세 클라우드의 자원을 함께 배정했습니다</p></div>
+          <div><h4>Kubernetes 격리 배포</h4><p>요청이 들어오면 K3s가 팀별로 격리된 문제 인스턴스를 프로비저닝합니다</p></div>
+          <div><h4>Windows 초기화 대기 해결</h4><p>초기화에 4분 걸리는 Windows VM 33대를 확보하고 팀별 제출 큐로 대기를 관리했습니다</p></div>
+        </div>
+        <div class="case-materials">
+          <div class="media-thumbs">
+            <a data-view-media data-kind="image" data-title="MSG CTF 대회 현장" data-description="2026년 11월 8일 대회장에서 경기 중인 참가팀들" href="assets/msg-2026-hall.webp"><img src="assets/msg-2026-hall-small.webp" width="960" height="540" alt="" loading="lazy">대회 현장</a>
+            <a data-view-media data-kind="image" data-title="MSG CTF 현장 점수판" data-description="외부 트랙과 내부 트랙의 점수 변화를 보여 주는 현장 화면" href="assets/msg-2026-scores.webp"><img src="assets/msg-2026-scores.webp" width="960" height="540" alt="" loading="lazy">현장 점수판</a>
+          </div>
+          <div class="case-actions"><a href="https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/cloud-cost.md" target="_blank" rel="noopener noreferrer">비용 기록 <span class="outward" aria-hidden="true">↗</span></a><a href="https://msg-ctf.github.io/" target="_blank" rel="noopener noreferrer">공식 대회 기록<span class="outward" aria-hidden="true">↗</span></a><a href="https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/platform.md#개인별-기여-기록" target="_blank" rel="noopener noreferrer">팀 기여 기록<span class="outward" aria-hidden="true">↗</span></a></div>
+        </div>
+        <details class="case-architecture">
+          <summary><span>클라우드 배포 흐름과 연동 코드</span></summary>
+          <div class="architecture-body">
+            <div><figure id="provisioning" class="project-film film-msgctf platform-film" data-film="msgctf" data-state="ready" data-duration="24000">
       <div class="film-stage platform-stage">
         <div class="platform-scenes"><section class="platform-scene platform-scene-0 motion" data-scene="0" style="--motion: platform-scene-1" aria-label="빌드"><div class="scene-copy"><p class="scene-service" data-role-name="DevSecOps">DevSecOps</p><h4>코드 검사부터 이미지 발행까지</h4><div class="scene-roles" aria-label="함께 동작하는 서비스"><span data-role-name="Backend">Backend</span></div></div><div class="pipeline-visual build-visual"><ol class="pipeline-flow"><li><span class="phase-marker"><span class="motion phase-check" style="--motion: build-gate-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></span><span>소스 검사</span></li><li><span class="phase-marker"><span class="motion phase-check" style="--motion: build-gate-2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></span><span>빌드·스캔</span></li><li><span class="phase-marker"><span class="motion phase-check" style="--motion: build-gate-3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></span><span>발행</span></li></ol><svg class="pipeline-drawing" viewBox="0 0 560 360" role="img" aria-label="DevSecOps가 소스를 빌드하고 이미지 레이어를 조립한 뒤 보안 검사와 SBOM을 거쳐 GHCR에 발행하는 예시">
       <path class="transport-guide" d="M123 163h101M363 163h70"/>
@@ -152,8 +207,15 @@
         <div class="platform-steps" role="group" aria-label="소개 장면 선택"><button class="platform-step" type="button" data-seek="5400" data-scene-select="0" aria-pressed="true" hidden><span class="step-number">01</span><span>빌드</span><span class="step-progress motion" style="--motion: platform-progress-1" aria-hidden="true"></span></button><button class="platform-step" type="button" data-seek="11400" data-scene-select="1" aria-pressed="false" hidden><span class="step-number">02</span><span>자원</span><span class="step-progress motion" style="--motion: platform-progress-2" aria-hidden="true"></span></button><button class="platform-step" type="button" data-seek="17400" data-scene-select="2" aria-pressed="false" hidden><span class="step-number">03</span><span>배치</span><span class="step-progress motion" style="--motion: platform-progress-3" aria-hidden="true"></span></button><button class="platform-step" type="button" data-seek="23400" data-scene-select="3" aria-pressed="false" hidden><span class="step-number">04</span><span>감시</span><span class="step-progress motion" style="--motion: platform-progress-4" aria-hidden="true"></span></button></div>
       </div>
       <figcaption><span id="msgctf-film-caption">플랫폼 동작 예시</span><button type="button" hidden aria-describedby="msgctf-film-caption" data-play="소개 재생" data-pause="일시정지" data-resume="이어서 재생" data-replay="다시 보기"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>소개 재생</span></button></figcaption>
-    </figure><details class="platform-overview"><summary>전체 역할과 연동 보기</summary><dl><div><dt>Frontend</dt><dd><p>참가자·운영 화면과 실행 요청 전달</p><span>Backend</span></dd></div><div><dt>Backend</dt><dd><p>인증·팀·점수 관리와 릴리스 등록</p><span>Frontend / DevSecOps / Scheduler</span></dd></div><div><dt>DevSecOps</dt><dd><p>문제 검증, 이미지 빌드와 보안 검사, SBOM·배포 자료 발행</p><span>GitHub Actions / GHCR / Backend / Runtime</span></dd></div><div><dt>Resource Broker</dt><dd><p>공통 인벤토리, 가용 후보 조회와 자원 예약</p><span>AWS / Azure / GCP / Scheduler</span></dd></div><div><dt>Scheduler</dt><dd><p>후보·예약 연동, Runtime 작업 조율과 인스턴스 수명 관리</p><span>Backend / Resource Broker / Runtime / Monitoring</span></dd></div><div><dt>Runtime</dt><dd><p>실행 환경 생성과 컨테이너·네트워크 격리</p><span>Scheduler / DevSecOps / Monitoring</span></dd></div><div><dt>Monitoring</dt><dd><p>상태 감시와 Scheduler 복구 신호 전달</p><span>Backend / Runtime / Resource Broker / Scheduler</span></dd></div></dl></details></div>
-        </div>
+    </figure></div>
+            <div class="architecture-copy">
+              <p>초기 설계에서 그린 배포·자원 예약·실행·감시 흐름입니다. 실제 대회에서는 내부·외부 트랙의 백엔드를 나누고 스케줄러와 클라우드 자원 관리를 공유했습니다</p>
+              <a href="https://msg-ctf.github.io/platform.html" target="_blank" rel="noopener noreferrer">대회 운영 구조 <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/MSG-CTF/resource-broker/tree/staging/app/adapters" target="_blank" rel="noopener noreferrer">AWS · Azure · GCP 연동 코드<span class="outward" aria-hidden="true">↗</span></a>
+              <details class="platform-overview"><summary>전체 역할과 연동 보기</summary><dl><div><dt>Frontend</dt><dd><p>참가자·운영 화면과 실행 요청 전달</p><span>Backend</span></dd></div><div><dt>Backend</dt><dd><p>인증·팀·점수 관리와 릴리스 등록</p><span>Frontend / DevSecOps / Scheduler</span></dd></div><div><dt>DevSecOps</dt><dd><p>문제 검증, 이미지 빌드와 보안 검사, SBOM·배포 자료 발행</p><span>GitHub Actions / GHCR / Backend / Runtime</span></dd></div><div><dt>Resource Broker</dt><dd><p>공통 인벤토리, 가용 후보 조회와 자원 예약</p><span>AWS / Azure / GCP / Scheduler</span></dd></div><div><dt>Scheduler</dt><dd><p>후보·예약 연동, Runtime 작업 조율과 인스턴스 수명 관리</p><span>Backend / Resource Broker / Runtime / Monitoring</span></dd></div><div><dt>Runtime</dt><dd><p>실행 환경 생성과 컨테이너·네트워크 격리</p><span>Scheduler / DevSecOps / Monitoring</span></dd></div><div><dt>Monitoring</dt><dd><p>상태 감시와 Scheduler 복구 신호 전달</p><span>Backend / Runtime / Resource Broker / Scheduler</span></dd></div></dl></details>
+            </div>
+          </div>
+        </details>
         <div class="feature-repositories">
           <p class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</p>
           <div class="link-row" aria-label="MSGCTF 구성 요소 저장소"><a href="https://github.com/MSG-CTF/front-team" target="_blank" rel="noopener noreferrer" aria-label="Frontend / MSG-CTF/front-team GitHub" title="MSG-CTF/front-team GitHub" class="github-link"><span>Frontend</span></a>
@@ -164,9 +226,33 @@
 <a href="https://github.com/MSG-CTF/msgctf-devsecops" target="_blank" rel="noopener noreferrer" aria-label="DevSecOps / MSG-CTF/msgctf-devsecops GitHub" title="MSG-CTF/msgctf-devsecops GitHub" class="github-link"><span>DevSecOps</span></a>
 <a href="https://github.com/MSG-CTF/sentinel" target="_blank" rel="noopener noreferrer" aria-label="Monitoring / MSG-CTF/sentinel GitHub" title="MSG-CTF/sentinel GitHub" class="github-link"><span>Monitoring</span></a></div>
         </div>
+        <p class="case-credit">사진 MSG CTF 운영팀 · 보드 화면 MSG CTF 프론트엔드 팀 <a href="https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/asset-sources.md" target="_blank" rel="noopener noreferrer">자료 출처<span class="outward" aria-hidden="true">↗</span></a></p>
       </article>
 
       <article class="project-row" id="detail-gnawlab">
+        <div class="project-copy">
+          <p class="project-meta">2026 / DEF CON 34 Demo Labs</p>
+          <h3 class="wordmark-title gnawlab-wordmark"><img src="assets/gnawlab.png" alt="" width="1194" height="432"><span class="sr-only">GnawLab</span></h3>
+          <p>AWS 실습 환경 GnawLab에 Bedrock Agent 시나리오를 기여했습니다. 검색한 문서와 에이전트의 실행 권한 사이에 어떤 경계가 있는지 살펴보고, 라스베이거스 Demo Labs에서 팀과 함께 시연했습니다</p>
+          <p class="role-line">연구·공동 발표 <span>AWS Bedrock · RAG · Terraform</span></p>
+          <div class="link-row" aria-label="관련 링크"><a href="https://github.com/Beaver-Dam-Community/GnawLab" target="_blank" rel="noopener noreferrer" aria-label="Beaver-Dam-Community/GnawLab GitHub" title="Beaver-Dam-Community/GnawLab GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>코드</span></a>
+<a href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer">발표자 소개</a></div>
+        </div>
+      <figure class="stage-record" id="demolabs" aria-labelledby="stage-title">
+        <a class="stage-photo" href="assets/defcon34-demolabs.webp" data-view-media data-kind="image"
+           data-title="DEF CON 34 Demo Labs 발표" data-description="라스베이거스 DEF CON 무대에서 AWS 아키텍처를 설명하는 이종윤" aria-label="DEF CON 34 발표 사진 크게 보기">
+          <img src="assets/defcon34-demolabs.webp" srcset="assets/defcon34-demolabs-small.webp 810w, assets/defcon34-demolabs.webp 1616w"
+               sizes="(max-width: 760px) 94vw, (max-width: 1400px) 52vw, 665px" width="1616" height="1080" alt="라스베이거스 DEF CON 무대에서 AWS 아키텍처를 설명하는 이종윤" loading="lazy">
+          <span class="photo-expand" aria-hidden="true"></span>
+        </a>
+        <figcaption class="stage-caption">
+          <div><h4 id="stage-title"><a href="https://info.defcon.org/defcon34/content/66504" target="_blank" rel="noopener noreferrer">DEF CON 34 Demo Labs <span class="outward" aria-hidden="true">↗</span></a></h4>
+            <p>GnawLab 공동 발표 · Las Vegas Convention Center</p></div>
+          <p class="stage-date"><time datetime="2026-08-07">2026년 8월 7일</time>·<time datetime="2026-08-08">8일</time></p>
+        </figcaption>
+      </figure>
+        <details class="gnaw-diagram case-architecture">
+          <summary>AWS 실습 환경 구조 보기</summary>
         <figure class="project-film film-gnawlab" data-film="gnawlab" data-state="ready" data-duration="12000">
       <div class="film-stage"><svg class="story-canvas branded-canvas" viewBox="0 0 560 376" role="img" aria-labelledby="gnawlab-story-title gnawlab-story-desc">
       <title id="gnawlab-story-title">문서의 맥락에서 에이전트의 권한까지</title><desc id="gnawlab-story-desc">GnawLab의 AWS Bedrock 연구를 문서, S3 지식 소스, Bedrock Agent와 실행 권한의 관계로 표현한 개념도</desc>
@@ -214,17 +300,22 @@
         </g></g><g class="chapter chapter-1"><path class="chapter-track" d="M28 341h160"/><path class="motion chapter-fill" style="--motion: chapter-1" pathLength="100" d="M28 341h160"/><text x="28" y="364"><tspan class="chapter-number">01</tspan><tspan dx="10">연구 문서</tspan></text></g><g class="chapter chapter-2"><path class="chapter-track" d="M200 341h160"/><path class="motion chapter-fill" style="--motion: chapter-2" pathLength="100" d="M200 341h160"/><text x="200" y="364"><tspan class="chapter-number">02</tspan><tspan dx="10">에이전트 동작</tspan></text></g><g class="chapter chapter-3"><path class="chapter-track" d="M372 341h160"/><path class="motion chapter-fill" style="--motion: chapter-3" pathLength="100" d="M372 341h160"/><text x="372" y="364"><tspan class="chapter-number">03</tspan><tspan dx="10">신뢰 경계</tspan></text></g></svg></div>
       <figcaption><span id="gnawlab-film-caption">문서의 맥락에서 에이전트의 권한까지</span><button type="button" hidden aria-describedby="gnawlab-film-caption" data-play="소개 재생" data-pause="일시정지" data-resume="이어서 재생" data-replay="다시 보기"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>소개 재생</span></button></figcaption>
     </figure>
-        <div class="project-copy">
-          <p class="project-meta">2026</p>
-          <h3 class="wordmark-title gnawlab-wordmark"><img src="assets/gnawlab.png" alt="" width="1194" height="432"><span class="sr-only">GnawLab</span></h3>
-          <p>실제 AWS 침해 사례를 Terraform으로 재현하는 오픈소스 보안 실습 프로젝트<br> AWS Bedrock Agent 시나리오를 기여하고 DEF CON 34 Demo Labs에서 공동 발표</p>
-          <p class="role-line">기여 <span>RAG 지식 베이스와 에이전트 사이의 신뢰 경계 연구</span></p>
-          <div class="link-row" aria-label="관련 링크"><a href="https://github.com/Beaver-Dam-Community/GnawLab" target="_blank" rel="noopener noreferrer" aria-label="Beaver-Dam-Community/GnawLab GitHub" title="Beaver-Dam-Community/GnawLab GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>코드</span></a>
-<a href="https://info.defcon.org/defcon34/content/66504" target="_blank" rel="noopener noreferrer">Demo Labs 발표</a></div>
-        </div>
+        </details>
       </article>
 
+      <div class="research-pair">
       <article class="project-row" id="detail-weave">
+        <div class="project-copy">
+          <p class="project-meta">2025 / 화이트햇 스쿨 3기</p>
+          <h3 class="brand-title"><img class="brand-mark weave-mark" src="assets/brands/weave.png" alt="" width="137" height="137">WEAVE</h3>
+          <p>같은 입력을 두 구성 요소가 다르게 읽으면 어떤 일이 생길까? 사례를 모아 연구 범위를 정하고, 원인이 같은 사례를 함께 찾아볼 수 있는 다섯 갈래의 분류 체계를 설계했습니다</p>
+          <p class="role-line">연구·분류 설계 <span>Web Semantic Gap</span></p>
+          <div class="link-set" role="group" aria-label="관련 링크"><div class="repository-links" role="group" aria-label="GitHub 저장소"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/WHS-webao/semantic_gap" target="_blank" rel="noopener noreferrer" aria-label="연구 / WHS-webao/semantic_gap GitHub" title="WHS-webao/semantic_gap GitHub" class="github-link"><span>연구</span></a>
+<a href="https://github.com/WHS-webao/WHS-webao.github.io" target="_blank" rel="noopener noreferrer" aria-label="웹 / WHS-webao/WHS-webao.github.io GitHub" title="WHS-webao/WHS-webao.github.io GitHub" class="github-link"><span>웹</span></a></div></div><div class="reference-links"><div class="link-row"><a href="https://semanticgap.mjsec.kr" target="_blank" rel="noopener noreferrer">사이트 열기</a></div></div></div>
+          <details class="resource-details"><summary>화면과 자료</summary><div class="link-row" aria-label="관련 링크"><a href="assets/weave-site.png" target="_blank" rel="noopener noreferrer">분류 화면</a>
+<a href="assets/weave-arch.png" target="_blank" rel="noopener noreferrer">구조</a>
+<a href="assets/weave-document.png" target="_blank" rel="noopener noreferrer">연구 문서</a></div></details>
+        </div>
         <figure class="project-film film-weave" data-film="weave" data-state="ready" data-duration="12000">
       <div class="film-stage"><svg class="story-canvas" viewBox="0 0 560 376" role="img" aria-labelledby="weave-story-title weave-story-desc">
       <title id="weave-story-title">원인 분류에서 개별 사례로</title><desc id="weave-story-desc">Semantic Gap을 다섯 가지 원인으로 분류하고, 구문 파싱과 중복 키 처리 차이에 속하는 HTTP Parameter Pollution 사례로 이어지는 연구 구조</desc>
@@ -283,20 +374,21 @@
             </g></g><g class="chapter chapter-1"><path class="chapter-track" d="M28 341h160"/><path class="motion chapter-fill" style="--motion: chapter-1" pathLength="100" d="M28 341h160"/><text x="28" y="364"><tspan class="chapter-number">01</tspan><tspan dx="10">원인 분류</tspan></text></g><g class="chapter chapter-2"><path class="chapter-track" d="M200 341h160"/><path class="motion chapter-fill" style="--motion: chapter-2" pathLength="100" d="M200 341h160"/><text x="200" y="364"><tspan class="chapter-number">02</tspan><tspan dx="10">사례 탐색</tspan></text></g><g class="chapter chapter-3"><path class="chapter-track" d="M372 341h160"/><path class="motion chapter-fill" style="--motion: chapter-3" pathLength="100" d="M372 341h160"/><text x="372" y="364"><tspan class="chapter-number">03</tspan><tspan dx="10">해석 차이</tspan></text></g></svg></div>
       <figcaption><span id="weave-film-caption">원인 분류에서 개별 사례로</span><button type="button" hidden aria-describedby="weave-film-caption" data-play="소개 재생" data-pause="일시정지" data-resume="이어서 재생" data-replay="다시 보기"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>소개 재생</span></button></figcaption>
     </figure>
-        <div class="project-copy">
-          <p class="project-meta">2025</p>
-          <h3 class="brand-title"><img class="brand-mark weave-mark" src="assets/brands/weave.png" alt="" width="137" height="137">WEAVE</h3>
-          <p>구성 요소 사이의 해석 차이로 생기는 Semantic Gap 취약점을 정리한 지식 플랫폼<br> 연구 범위를 정의하고 사례를 원인 중심의 분류 체계로 정리</p>
-          <p class="role-line">역할 <span>연구 범위·분류 체계 설계 / 화이트햇 스쿨 3기</span></p>
-          <div class="link-set" role="group" aria-label="관련 링크"><div class="repository-links" role="group" aria-label="GitHub 저장소"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/WHS-webao/semantic_gap" target="_blank" rel="noopener noreferrer" aria-label="연구 / WHS-webao/semantic_gap GitHub" title="WHS-webao/semantic_gap GitHub" class="github-link"><span>연구</span></a>
-<a href="https://github.com/WHS-webao/WHS-webao.github.io" target="_blank" rel="noopener noreferrer" aria-label="웹 / WHS-webao/WHS-webao.github.io GitHub" title="WHS-webao/WHS-webao.github.io GitHub" class="github-link"><span>웹</span></a></div></div><div class="reference-links"><div class="link-row"><a href="https://semanticgap.mjsec.kr" target="_blank" rel="noopener noreferrer">사이트 열기</a></div></div></div>
-          <details class="resource-details"><summary>화면과 자료</summary><div class="link-row" aria-label="관련 링크"><a href="assets/weave-site.png" target="_blank" rel="noopener noreferrer">분류 화면</a>
-<a href="assets/weave-arch.png" target="_blank" rel="noopener noreferrer">구조</a>
-<a href="assets/weave-document.png" target="_blank" rel="noopener noreferrer">연구 문서</a></div></details>
-        </div>
       </article>
 
       <article class="project-row" id="dbreach">
+        <div class="project-copy">
+          <p class="project-meta">2024.12 시작 / 학부 연구</p>
+          <h3>DBREACH</h3>
+          <p>압축된 데이터베이스의 크기를 다시 측정하면 같은 결과가 나올까? MariaDB 실험 환경을 Docker로 구성하고, 측정값의 잡음과 결과가 달라지는 조건을 기록했습니다</p>
+          <p class="role-line">실험 설계·측정 <span>MariaDB · Python · Docker</span></p>
+          <div class="link-row" aria-label="관련 링크"><a href="https://github.com/jongcoding/compression-side" target="_blank" rel="noopener noreferrer" aria-label="jongcoding/compression-side GitHub" title="jongcoding/compression-side GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>코드</span></a>
+<a href="https://www.notion.so/dbreach-attack-code-19110e1b513780388c51e433398afb36" target="_blank" rel="noopener noreferrer" aria-label="연구 노트 / Notion" class="service-link"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16"><span>연구 노트</span></a>
+<a href="https://sp2023.ieee-security.org/" target="_blank" rel="noopener noreferrer">참고 학회 S&amp;P 2023</a></div>
+          <details class="resource-details"><summary>화면과 자료</summary><div class="link-row" aria-label="관련 링크"><a href="assets/dbreach-setup.png" target="_blank" rel="noopener noreferrer">실험 환경</a>
+<a href="assets/dbreach-loop.png" target="_blank" rel="noopener noreferrer">측정 흐름</a>
+<a href="assets/dbreach-group.png" target="_blank" rel="noopener noreferrer">실험 기록</a></div></details>
+        </div>
         <figure class="project-film film-dbreach" data-film="dbreach" data-state="ready" data-duration="12000">
       <div class="film-stage"><svg class="story-canvas" viewBox="0 0 560 376" role="img" aria-labelledby="dbreach-story-title dbreach-story-desc">
       <title id="dbreach-story-title">환경 구성부터 재현 조건 검토까지</title><desc id="dbreach-story-desc">Docker 기반 MariaDB 실험 환경, 데이터 압축에 따른 저장 크기 변화의 개념도, 측정 잡음과 재현 조건의 검토 항목</desc>
@@ -331,61 +423,126 @@
           <rect filter="url(#dbreach-soft-shadow)" class="surface" x="28" y="132" width="504" height="188" rx="5"/><g class="motion experiment-record" style="--motion: last-1"><text class="record-number" x="48" y="168">01</text><text class="record-title" x="92" y="168">환경 통제</text><text class="record-detail" x="512" y="168" text-anchor="end">Docker / MariaDB</text><path class="story-rule" d="M48 190H512"/></g><g class="motion experiment-record" style="--motion: last-2"><text class="record-number" x="48" y="226">02</text><text class="record-title" x="92" y="226">반복 측정</text><text class="record-detail" x="512" y="226" text-anchor="end">측정 잡음과 변동</text><path class="story-rule" d="M48 248H512"/></g><g class="motion experiment-record" style="--motion: last-3"><text class="record-number" x="48" y="284">03</text><text class="record-title" x="92" y="284">재현 검토</text><text class="record-detail" x="512" y="284" text-anchor="end">실험 조건과 기록</text></g></g></g><g class="chapter chapter-1"><path class="chapter-track" d="M28 341h160"/><path class="motion chapter-fill" style="--motion: chapter-1" pathLength="100" d="M28 341h160"/><text x="28" y="364"><tspan class="chapter-number">01</tspan><tspan dx="10">환경 구성</tspan></text></g><g class="chapter chapter-2"><path class="chapter-track" d="M200 341h160"/><path class="motion chapter-fill" style="--motion: chapter-2" pathLength="100" d="M200 341h160"/><text x="200" y="364"><tspan class="chapter-number">02</tspan><tspan dx="10">압축 관찰</tspan></text></g><g class="chapter chapter-3"><path class="chapter-track" d="M372 341h160"/><path class="motion chapter-fill" style="--motion: chapter-3" pathLength="100" d="M372 341h160"/><text x="372" y="364"><tspan class="chapter-number">03</tspan><tspan dx="10">재현 검토</tspan></text></g></svg></div>
       <figcaption><span id="dbreach-film-caption">환경 구성부터 재현 조건 검토까지</span><button type="button" hidden aria-describedby="dbreach-film-caption" data-play="소개 재생" data-pause="일시정지" data-resume="이어서 재생" data-replay="다시 보기"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>소개 재생</span></button></figcaption>
     </figure>
-        <div class="project-copy">
-          <p class="project-meta">2024년 12월 시작</p>
-          <h3>DBREACH</h3>
-          <p>데이터베이스 압축 과정에서 생기는 크기 차이를 분석한 학부 연구<br> MariaDB 실험 환경을 Docker로 구성하고 측정값의 잡음과 재현 조건을 검토</p>
-          <p class="role-line">역할 <span>연구와 실험 환경 구성 / MariaDB, Python, Docker</span></p>
-          <div class="link-row" aria-label="관련 링크"><a href="https://github.com/jongcoding/compression-side" target="_blank" rel="noopener noreferrer" aria-label="jongcoding/compression-side GitHub" title="jongcoding/compression-side GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>코드</span></a>
-<a href="https://www.notion.so/dbreach-attack-code-19110e1b513780388c51e433398afb36" target="_blank" rel="noopener noreferrer" aria-label="연구 노트 / Notion" class="service-link"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16"><span>연구 노트</span></a>
-<a href="https://sp2023.ieee-security.org/" target="_blank" rel="noopener noreferrer">참고 학회 S&amp;P 2023</a></div>
-          <details class="resource-details"><summary>화면과 자료</summary><div class="link-row" aria-label="관련 링크"><a href="assets/dbreach-setup.png" target="_blank" rel="noopener noreferrer">실험 환경</a>
-<a href="assets/dbreach-loop.png" target="_blank" rel="noopener noreferrer">측정 흐름</a>
-<a href="assets/dbreach-group.png" target="_blank" rel="noopener noreferrer">실험 기록</a></div></details>
-        </div>
       </article>
+      </div>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><h2 id="experience-title">경력</h2><p></p></div>
-      <article class="job" id="enki">
-        <div class="job-heading">
-          <p class="project-meta">2026년 3월 ~ 현재</p>
-          <h3 class="wordmark-title enki-wordmark"><img src="assets/brands/enki.svg" alt="" width="1300" height="670"><span class="sr-only">ENKI WhiteHat</span></h3>
-          <p class="job-role">Security Researcher<br> Content Team</p>
-          <a href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer" class="text-link">공개 발표자 소개</a>
-        </div>
-        <div class="job-body">
-          <dl class="workstreams">
-            <div><dt>웹 보안과 취약점 연구</dt><dd>웹 애플리케이션의 구조와 인증 흐름을 분석하고 취약점이 발생하는 조건과 영향을 연구</dd></div>
-            <div><dt>클라우드·AI 에이전트 보안 연구</dt><dd>AWS Bedrock Agent와 RAG 지식 베이스, OIDC 인증 흐름, IAM 신뢰 정책을 중심으로 애플리케이션과 클라우드 사이의 신뢰 경계 연구</dd></div>
-            <div><dt>보안 연구 환경 개발과 검증</dt><dd>Docker·Compose·Nginx 기반 연구 환경 구성, 취약점 재현 조건과 서비스 동작 검증, 연구 결과 문서화</dd></div>
-          </dl>
-          <div class="challenge-grid" aria-label="제작한 CTF 문제">
-            <div>
-              <p class="challenge-event">CODEGATE 2026</p>
-              <h4>Sealed Board</h4>
-              <p>예선 Web 문제 출제 / 3월 28일</p>
-              <div class="link-row" aria-label="관련 링크"><a href="http://ctf.codegate.org/" target="_blank" rel="noopener noreferrer">대회 사이트</a>
-<a href="https://ctftime.org/event/3131" target="_blank" rel="noopener noreferrer" aria-label="CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>CTFtime</span></a></div>
-            </div>
-            <div>
-              <p class="challenge-event">HACKTHEON Sejong 2026</p>
-              <h4>Phantompass / Observatory</h4>
-              <p>예선 Web 2문제 출제 / 4월 25일</p>
-              <div class="link-row" aria-label="관련 링크"><a href="https://hacktheon.org/y2026/eng" target="_blank" rel="noopener noreferrer">대회 사이트</a>
-<a href="https://ctftime.org/event/3199/" target="_blank" rel="noopener noreferrer" aria-label="CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>CTFtime</span></a></div>
-            </div>
-          </div>
-          <p class="authorship-note" id="cce"><strong>CCE 2026</strong><span>예선·본선 웹 문제 출제</span></p>
-        </div>
-      </article>
-
-
+    <section class="section fieldwork" id="fieldwork" aria-labelledby="fieldwork-title">
+      <div class="section-heading field-heading">
+        <h2 id="fieldwork-title">ENKI 대회 출제 및 운영</h2><div class="field-tools"><span>2026</span></div>
+      </div>
+      <table class="event-table" aria-labelledby="fieldwork-title">
+        <colgroup><col class="event-name-col"><col class="event-schedule-col"><col></colgroup>
+        <thead><tr><th scope="col">대회</th><th scope="col">일정</th><th scope="col">담당 업무</th></tr></thead>
+        <tbody id="codegate">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark competition-wordmark"><img src="assets/competitions/codegate-wordmark.png" width="780" height="124" loading="lazy" alt=""></span>
+                <span>CODEGATE</span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-03-28">3월 28일</time></span> <span class="event-stage">온라인 예선</span></td>
+            <td class="event-work" rowspan="2">Web 문제 출제</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-23">7월 23</time>~<time datetime="2026-07-24">24일</time></span> <span class="event-stage">본선</span></td>
+          </tr>
+        </tbody>
+        <tbody id="hacktheon">
+          <tr>
+            <th scope="rowgroup" rowspan="3">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/hacktheon.png" width="500" height="108" loading="lazy" alt=""></span>
+                <span>핵테온 세종</span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-04-25">4월 25일</time></span> <span class="event-stage">온라인 예선</span></td>
+            <td class="event-work">Web 문제 2개 출제</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-09">7월 9일</time></span> <span class="event-stage">본선</span></td>
+            <td class="event-work">Web 문제 출제</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-10">7월 10일</time></span> <span class="event-stage">문제 리뷰</span></td>
+            <td class="event-work">본선 문제 풀이 발표</td>
+          </tr>
+        </tbody>
+        <tbody id="gntp">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/sector.webp" width="270" height="270" loading="lazy" alt=""></span>
+                <span>SECTOR<small>경남테크노파크</small></span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-13">7월 13</time>~<time datetime="2026-07-14">14일</time></span> <span class="event-stage">출제 기간</span></td>
+            <td class="event-work" rowspan="2">Web 문제 출제</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-14">7월 14일</time></span> <span class="event-stage">김해 현장 본선</span></td>
+          </tr>
+        </tbody>
+        <tbody id="cce">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/cce.png" width="256" height="225" loading="lazy" alt=""></span>
+                <span>CCE<small>사이버공격방어대회</small></span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-08-22">8월 22일</time></span> <span class="event-stage">온라인 예선</span></td>
+            <td class="event-work">Web 문제 2개 출제</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-09-17">9월 17일</time></span> <span class="event-stage">본선</span></td>
+            <td class="event-work">Live Fire 시나리오 제작</td>
+          </tr>
+        </tbody>
+        <tbody id="fiesta">
+          <tr>
+            <th scope="rowgroup" rowspan="1">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/fiesta.png" width="404" height="120" loading="lazy" alt=""></span>
+                <span>FIESTA<small>금융보안원 주최</small></span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-10-03">10월 3일</time></span> <span class="event-stage">온라인 본선</span></td>
+            <td class="event-work">KOTH 문제 출제</td>
+          </tr>
+        </tbody>
+        <tbody id="acdc">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark competition-wordmark"><img src="assets/competitions/acdc-wordmark.png" width="780" height="119" loading="lazy" alt=""></span>
+                <span>ACDC</span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-10-30">10월 30일</time></span> <span class="event-stage">출제 기록</span></td>
+            <td class="event-work" rowspan="2">Web·AI·Cloud 문제와 KOTH 문제 출제</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-10-31">10월 31일</time></span> <span class="event-stage">온라인 예선</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <details class="resource-details event-sources"><summary>대회 기록과 프로그램</summary><div class="link-row"><a href="https://ctftime.org/event/3131" target="_blank" rel="noopener noreferrer">CODEGATE · CTFtime<span class="outward" aria-hidden="true">↗</span></a><a href="https://www.hacktheon.org/y2026/p2/c1/" target="_blank" rel="noopener noreferrer">HACKTHEON Sejong<span class="outward" aria-hidden="true">↗</span></a><a href="https://ctftime.org/event/3199/" target="_blank" rel="noopener noreferrer">HACKTHEON · CTFtime<span class="outward" aria-hidden="true">↗</span></a><a href="https://ctftime.org/event/3292/" target="_blank" rel="noopener noreferrer">CODEGATE 본선 <span class="outward" aria-hidden="true">↗</span></a><a href="https://www.hacktheon.org/y2026/" target="_blank" rel="noopener noreferrer">핵테온 세종 프로그램 <span class="outward" aria-hidden="true">↗</span></a><a href="https://cybersummit.kr/cce/overview" target="_blank" rel="noopener noreferrer">CCE <span class="outward" aria-hidden="true">↗</span></a><a href="https://www.fsec.or.kr/bbs/detail?bbsNo=12033&amp;menuNo=69" target="_blank" rel="noopener noreferrer">FIESTA <span class="outward" aria-hidden="true">↗</span></a><a href="https://eiec.kdi.re.kr/policy/materialView.do?num=284664" target="_blank" rel="noopener noreferrer">CODEGATE 대회 결과 <span class="outward" aria-hidden="true">↗</span></a><a href="https://gntp-sector.kr/" target="_blank" rel="noopener noreferrer">경남테크노파크 SECTOR <span class="outward" aria-hidden="true">↗</span></a></div></details>
     </section>
 
-    <section class="section" id="activities" aria-labelledby="activities-title">
-      <div class="section-heading"><h2 id="activities-title">활동</h2><p></p></div>
+    <section class="section operations" id="operations" aria-labelledby="operations-title">
+      <div class="section-heading"><h2 id="operations-title">대학 연합 대회 운영</h2></div>
+      <article class="activity-row" id="msg-operations">
+        <div class="activity-heading">
+          <p class="project-meta"><time datetime="2026-11-08">2026.11.08</time></p>
+          <h3 class="brand-title"><img class="operations-logo" src="assets/msg-2026-wordmark.webp" width="783" height="571" loading="lazy" alt="">MSG CTF 2026</h3>
+          <p>플랫폼 PM · 대회 운영</p>
+        </div>
+        <div class="activity-body"><p>개발팀 사이의 연동과 운영 점검을 맡고, 대회 당일 내부·외부 두 트랙을 함께 운영했습니다</p>
+          <a class="record-link" href="#msgctf">대표 프로젝트 보기 <span aria-hidden="true">↑</span></a>
+        </div>
+      </article>
       <article class="activity-row" id="inc0gnito">
         <div class="activity-heading"><p class="project-meta">2026년 2월 ~ 5월</p><h3 class="brand-title"><img class="brand-mark incognito-mark" src="assets/brands/incognito.png" alt="" width="460" height="460">INC0GNITO CTF</h3><p>운영 총괄 / 문제 출제</p></div>
         <div class="activity-body">
@@ -393,13 +550,47 @@
           <div class="link-set" role="group" aria-label="관련 링크"><div class="link-row"><a href="https://github.com/Incognito-CTF/incognito-ctf.github.io" target="_blank" rel="noopener noreferrer" aria-label="Incognito-CTF/incognito-ctf.github.io GitHub" title="Incognito-CTF/incognito-ctf.github.io GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>코드</span></a></div><div class="service-links" role="group" aria-label="Dreamhack"><span class="service-label"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16">Dreamhack</span><div class="link-row"><a href="https://dreamhack.io/ctf/792" target="_blank" rel="noopener noreferrer" aria-label="예선 / Dreamhack">예선</a>
 <a href="https://dreamhack.io/ctf/814" target="_blank" rel="noopener noreferrer" aria-label="본선 / Dreamhack">본선</a></div></div><div class="link-row"><a href="https://github.com/Incognito-CTF/incognito-ctf.github.io/blob/main/docs/final-plan.md" target="_blank" rel="noopener noreferrer" aria-label="본선 운영 계획 / Incognito-CTF/incognito-ctf.github.io GitHub" title="Incognito-CTF/incognito-ctf.github.io GitHub" class="github-link"><span>본선 운영 계획</span></a>
 <a href="https://github.com/Incognito-CTF/incognito-ctf.github.io/blob/main/docs/finals-challenges.md" target="_blank" rel="noopener noreferrer" aria-label="본선 출제 기록 / Incognito-CTF/incognito-ctf.github.io GitHub" title="Incognito-CTF/incognito-ctf.github.io GitHub" class="github-link"><span>본선 출제 기록</span></a></div></div>
-          <div class="authored-links"><span>제작한 문제</span><div class="link-set" role="group" aria-label="관련 링크"><div class="service-links" role="group" aria-label="Dreamhack"><span class="service-label"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16">Dreamhack</span><div class="link-row"><a href="https://dreamhack.io/wargame/challenges/2697" target="_blank" rel="noopener noreferrer" aria-label="edge-gate / Dreamhack">edge-gate</a>
-<a href="https://dreamhack.io/wargame/challenges/2698" target="_blank" rel="noopener noreferrer" aria-label="MJSEC Forge Console / Dreamhack">MJSEC Forge Console</a>
-<a href="https://dreamhack.io/wargame/challenges/2699" target="_blank" rel="noopener noreferrer" aria-label="INVISIBLE / Dreamhack">INVISIBLE</a>
-<a href="https://dreamhack.io/wargame/challenges/2956" target="_blank" rel="noopener noreferrer" aria-label="Checkmate Denied / Dreamhack">Checkmate Denied</a>
-<a href="https://dreamhack.io/wargame/challenges/2957" target="_blank" rel="noopener noreferrer" aria-label="RENJU-SWAP / Dreamhack">RENJU-SWAP</a></div></div></div></div>
         </div>
       </article>
+      <article class="activity-row" id="detail-msg-ctf">
+        <div class="activity-heading">
+          <p class="project-meta">2025</p>
+          <h3 class="brand-title"><img class="brand-mark" src="assets/brands/msgctf.png" width="42" height="42" loading="lazy" alt="">MSG CTF 2025</h3>
+          <p>공동 운영 · 플랫폼 개발</p>
+        </div>
+        <div class="activity-body"><p>두 차례 대회를 공동 운영했습니다. 2회차에는 다섯 대학 보안동아리에서 약 100명, 50팀이 참가했습니다. 제출·채점 서버와 스코어보드, Discord 운영 도구를 연동하고 Web·MISC 문제를 제작했습니다</p>
+        <div class="link-set" role="group" aria-label="관련 링크"><div class="repository-links" role="group" aria-label="GitHub 저장소"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/jongcoding/MSG_CTF_WEB" target="_blank" rel="noopener noreferrer" aria-label="Frontend / jongcoding/MSG_CTF_WEB GitHub" title="jongcoding/MSG_CTF_WEB GitHub" class="github-link"><span>Frontend</span></a>
+<a href="https://github.com/jongcoding/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="Backend / jongcoding/MSG_CTF_BACK GitHub" title="jongcoding/MSG_CTF_BACK GitHub" class="github-link"><span>Backend</span></a>
+<a href="https://github.com/MJSEC-MJU/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="공동 Backend / MJSEC-MJU/MSG_CTF_BACK GitHub" title="MJSEC-MJU/MSG_CTF_BACK GitHub" class="github-link"><span>공동 Backend</span></a>
+<a href="https://github.com/jongcoding/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="Discord Bot / jongcoding/MSG_DISCORDBOT GitHub" title="jongcoding/MSG_DISCORDBOT GitHub" class="github-link"><span>Discord Bot</span></a>
+<a href="https://github.com/MJSEC-MJU/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="공동 Discord Bot / MJSEC-MJU/MSG_DISCORDBOT GitHub" title="MJSEC-MJU/MSG_DISCORDBOT GitHub" class="github-link"><span>공동 Discord Bot</span></a>
+<a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM" target="_blank" rel="noopener noreferrer" aria-label="문제 / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>문제</span></a></div></div><div class="reference-links"><div class="service-links" role="group" aria-label="Notion"><span class="service-label"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16">Notion</span><div class="link-row"><a href="https://plucky-ink-23c.notion.site/MSG_CTF_WEB-Project-1770f19c72be802e9358da5441dec400" target="_blank" rel="noopener noreferrer" aria-label="프로젝트 문서 / Notion">프로젝트 문서</a>
+<a href="https://www.notion.so/2220f19c72be80c78e83e6f56ebefa63" target="_blank" rel="noopener noreferrer" aria-label="2회차 운영 기록 / Notion">2회차 운영 기록</a></div></div><div class="link-row"><a href="https://discord.gg/2qRzrXjjxZ" target="_blank" rel="noopener noreferrer" aria-label="Discord" class="service-link"><img class="link-icon link-icon--discord" src="assets/brands/discord.svg" alt="" width="16" height="16"><span>Discord</span></a></div></div></div><details class="resource-details"><summary>화면과 자료</summary><div class="link-row" aria-label="관련 링크"><a href="assets/msg-ctf-hero.png" target="_blank" rel="noopener noreferrer">대회 화면</a>
+<a href="assets/msg-ctf-rank.png" target="_blank" rel="noopener noreferrer">대회 결과</a>
+<a href="assets/msg-ctf-discord.png" target="_blank" rel="noopener noreferrer">Discord 운영</a>
+<a href="assets/msgctf-arch.png" target="_blank" rel="noopener noreferrer">아키텍처</a>
+<a href="assets/msgctf-scoreboard.png" target="_blank" rel="noopener noreferrer">스코어보드</a>
+<a href="assets/msgctf-bot.png" target="_blank" rel="noopener noreferrer">봇 화면</a></div></details></div>
+      </article>
+    </section>
+
+    <section class="section" id="activities" aria-labelledby="activities-title">
+      <div class="section-heading"><h2 id="activities-title">활동 이력</h2><p></p></div>
+      <article class="apex-record" id="apex">
+        <div class="apex-copy">
+          <img class="apex-mark" src="assets/competitions/apex.png" width="520" height="150" loading="lazy" alt="Allied Power Exercise">
+          <p class="activity-date"><time datetime="2026-09-14">2026.09.14</time> ~ <time datetime="2026-09-18">09.18</time></p>
+          <h3>APEX 2026</h3>
+          <p class="apex-role">RT&amp;GT 참가</p>
+          <p>서울 코엑스에서 열린 국제 사이버훈련 Allied Power Exercise에 RT&amp;GT로 참가했습니다</p>
+          <a class="record-link" href="https://cybersummit.kr/apex/introduction" target="_blank" rel="noopener noreferrer">공식 훈련 소개 <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="apex-photo">
+          <a data-view-media data-kind="image" data-title="APEX 2026 · RT&amp;GT" data-description="APEX 26 행사 무대에서 촬영한 RT&amp;GT 단체 사진" href="assets/apex-2026-team.webp"><img src="assets/apex-2026-team.webp" width="1560" height="1141" loading="lazy" alt="APEX 26 무대에 함께 선 RT&amp;GT 참가자들"></a>
+          <figcaption>RT&amp;GT 단체 사진 · APEX 26</figcaption>
+        </figure>
+      </article>
+
       <article class="activity-row" id="mjsec">
         <div class="activity-heading"><p class="project-meta">2024년 창립</p><h3 class="brand-title"><svg class="brand-mark mjsec-mark" viewBox="96 96 320 320" width="42" height="42" aria-hidden="true" focusable="false"><image href="assets/brands/mjsec.png" width="512" height="512"/></svg><span>MJSEC</span></h3><p>창립자 / 초대 회장</p></div>
         <div class="activity-body">
@@ -411,8 +602,46 @@
         </div>
       </article>
     </section>
-<section class="section" id="archive" aria-labelledby="archive-title">
-      <div class="section-heading"><h2 id="archive-title">그 외 프로젝트</h2><p></p></div>
+    <section class="section teaching" id="teaching" aria-labelledby="teaching-title">
+      <div class="section-heading"><h2 id="teaching-title">강의</h2></div>
+      <article class="teaching-entry" id="smart-city">
+        <time datetime="2026-10-12">2026.10.12</time>
+        <div><h3>스마트시티 웹 취약점 점검 과정</h3>
+          <p>2회차 강사 · 웹 취약점 점검</p>
+        </div>
+      </article>
+    </section>
+    <section class="section" id="achievements" aria-labelledby="awards-title">
+      <div class="section-heading"><h2 id="awards-title">수상과 대회</h2><p></p></div>
+      <div class="competition-highlights">
+      <article id="defcon34">
+        <div class="record-brand defcon-mark"><img src="assets/competitions/defcon-wordmark.png" alt="" width="300" height="51" loading="lazy"></div>
+        <p class="eyebrow">2026</p>
+        <h3>DEF CON 34 <span>CTF 결승</span></h3>
+        <p>The Seoul Sauna Shogunate 팀으로 결승 출전</p>
+        <p class="highlight-note">예선 세계 7위 / 8,641점</p>
+        <div class="link-row" aria-label="관련 링크"><a href="https://ctftime.org/event/3205/" target="_blank" rel="noopener noreferrer" aria-label="예선 결과 / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>예선 결과</span></a>
+<a href="https://defcon.org/html/links/dc-ctf.html" target="_blank" rel="noopener noreferrer">DEF CON CTF</a></div>
+      </article>
+      <article class="rubiya-record"><h3 class="rubiya-mark"><img src="assets/competitions/rubiyalab-wordmark.svg" alt="RubiyaLab" width="205" height="57" loading="lazy"></h3><p class="rubiya-joined">2026년 합류</p><p>UofTCTF 2026 팀 8위 / 0xL4ugh CTF v5 팀 4위<br> 0xFUN CTF 2026 참가</p><div class="link-row" aria-label="관련 링크"><a href="https://ctftime.org/team/303159/" target="_blank" rel="noopener noreferrer" aria-label="팀 대회 기록 / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>팀 대회 기록</span></a>
+<a href="https://rubiyalab.team/" target="_blank" rel="noopener noreferrer">팀 사이트</a></div></article>
+      </div>
+      <div class="awards-grid">
+        <article><p class="project-meta">2025 / 개인전</p><div class="record-brand"><img src="assets/competitions/gamgyul.webp" alt="" width="384" height="92" loading="lazy"></div><h3>감귤 CTF</h3><p class="award-result">1위</p><p>참가자 156명</p><div class="link-row" aria-label="관련 링크"><a href="https://dreamhack.io/ctf/766" target="_blank" rel="noopener noreferrer" aria-label="대회 기록 / Dreamhack" class="service-link"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16"><span>대회 기록</span></a></div></article>
+        <article><p class="project-meta">2025 / Web</p><div class="record-brand"><img src="assets/competitions/uranus.webp" alt="" width="360" height="119" loading="lazy"></div><h3>SPACE WAR URANUS</h3><p class="award-result">1위</p><p>Web 분야 개인전</p><div class="link-row" aria-label="관련 링크"><a href="https://ialleejy.tistory.com/54" target="_blank" rel="noopener noreferrer" aria-label="풀이 기록 / Tistory" class="service-link"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16"><span>풀이 기록</span></a>
+<a href="assets/ctf-uranus-web.png" target="_blank" rel="noopener noreferrer">Web 결과</a>
+<a href="assets/ctf-uranus-rank.png" target="_blank" rel="noopener noreferrer">순위표</a></div></article>
+        <article><p class="project-meta">2023 / 정보사령부</p><h3>보안경연대회</h3><p class="award-result">우수상</p><p>보안 도구와 정책 제안</p><div class="link-row" aria-label="관련 링크"><a href="assets/award.png" target="_blank" rel="noopener noreferrer">수상 기록</a></div></article>
+      </div>
+      <div class="writeups"><h3>대회 풀이 기록</h3><div class="link-set" role="group" aria-label="관련 링크"><div class="service-links" role="group" aria-label="Tistory"><span class="service-label"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16">Tistory</span><div class="link-row"><a href="https://ialleejy.tistory.com/55" target="_blank" rel="noopener noreferrer" aria-label="CCE 2025 / Tistory">CCE 2025</a>
+<a href="https://ialleejy.tistory.com/49" target="_blank" rel="noopener noreferrer" aria-label="HACKTHEON 2025 / Tistory">HACKTHEON 2025</a>
+<a href="https://ialleejy.tistory.com/11" target="_blank" rel="noopener noreferrer" aria-label="LG U+ 2024 / Tistory">LG U+ 2024</a></div></div></div></div>
+      <p class="participation-note">그 외 참가 / WhiteHat School CTF 2025, FIESTA 2024, CCE 일반부 2024·2025, CCE 공공부 2022·2023</p>
+    </section>
+
+    <section class="section archive-section" id="archive" aria-labelledby="archive-title">
+      <details class="archive-disclosure">
+        <summary><h2 id="archive-title">그 외 프로젝트</h2><span class="archive-count">6개</span></summary>
       <article class="archive-row" id="tokencat">
       <p class="archive-year">2026</p>
       <div class="archive-copy"><h3>TokenCat</h3><p>Claude와 Codex 사용량을 한눈에 확인하는 Windows 데스크톱 위젯</p><p class="archive-role">Electron / 다중 계정 / 가로·세로·미니 레이아웃 / 자동 업데이트</p><div class="link-row" aria-label="관련 링크"><a href="https://github.com/jongcoding/TokenCat" target="_blank" rel="noopener noreferrer" aria-label="jongcoding/TokenCat GitHub" title="jongcoding/TokenCat GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>코드</span></a>
@@ -420,22 +649,6 @@
     </article><article class="archive-row" id="watchdog">
       <p class="archive-year">2026</p>
       <div class="archive-copy"><h3>Watchdog</h3><p>보안 연구 실행 기록과 발견 사항을 관리하는 연구 워크플로 프로젝트</p><p class="archive-role">실행·기록 구조 / API 계약 / CI 검증</p><div class="link-row" aria-label="관련 링크"><a href="https://github.com/WATCHDOG-INCOGNITO/watchdog" target="_blank" rel="noopener noreferrer" aria-label="WATCHDOG-INCOGNITO/watchdog GitHub" title="WATCHDOG-INCOGNITO/watchdog GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>코드</span></a></div></div>
-    </article><article class="archive-row" id="detail-msg-ctf">
-      <p class="archive-year">2025</p>
-      <div class="archive-copy"><h3>MSG CTF</h3><p>제출·채점·스코어보드와 Discord 운영 도구를 연결한 대회 플랫폼<br> 2025년 두 차례 공동 운영하며 2회차에는 5개 대학 보안동아리, 약 100명·50팀 참여</p><p class="archive-role">플랫폼 개발과 프론트·백엔드 연동 / 대회 공동 운영 / Web·MISC 문제 제작</p><div class="link-set" role="group" aria-label="관련 링크"><div class="repository-links" role="group" aria-label="GitHub 저장소"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/jongcoding/MSG_CTF_WEB" target="_blank" rel="noopener noreferrer" aria-label="Frontend / jongcoding/MSG_CTF_WEB GitHub" title="jongcoding/MSG_CTF_WEB GitHub" class="github-link"><span>Frontend</span></a>
-<a href="https://github.com/jongcoding/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="Backend / jongcoding/MSG_CTF_BACK GitHub" title="jongcoding/MSG_CTF_BACK GitHub" class="github-link"><span>Backend</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="공동 Backend / MJSEC-MJU/MSG_CTF_BACK GitHub" title="MJSEC-MJU/MSG_CTF_BACK GitHub" class="github-link"><span>공동 Backend</span></a>
-<a href="https://github.com/jongcoding/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="Discord Bot / jongcoding/MSG_DISCORDBOT GitHub" title="jongcoding/MSG_DISCORDBOT GitHub" class="github-link"><span>Discord Bot</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="공동 Discord Bot / MJSEC-MJU/MSG_DISCORDBOT GitHub" title="MJSEC-MJU/MSG_DISCORDBOT GitHub" class="github-link"><span>공동 Discord Bot</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM" target="_blank" rel="noopener noreferrer" aria-label="문제 / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>문제</span></a></div></div><div class="reference-links"><div class="service-links" role="group" aria-label="Notion"><span class="service-label"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16">Notion</span><div class="link-row"><a href="https://plucky-ink-23c.notion.site/MSG_CTF_WEB-Project-1770f19c72be802e9358da5441dec400" target="_blank" rel="noopener noreferrer" aria-label="프로젝트 문서 / Notion">프로젝트 문서</a>
-<a href="https://www.notion.so/2220f19c72be80c78e83e6f56ebefa63" target="_blank" rel="noopener noreferrer" aria-label="2회차 운영 기록 / Notion">2회차 운영 기록</a></div></div><div class="link-row"><a href="https://discord.gg/2qRzrXjjxZ" target="_blank" rel="noopener noreferrer" aria-label="Discord" class="service-link"><img class="link-icon link-icon--discord" src="assets/brands/discord.svg" alt="" width="16" height="16"><span>Discord</span></a></div></div></div><div class="authored-links"><span>제작한 문제</span><div class="link-row" aria-label="관련 링크"><a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM/tree/main/jmt" target="_blank" rel="noopener noreferrer" aria-label="jmt / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>jmt</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM/tree/main/django_session" target="_blank" rel="noopener noreferrer" aria-label="django_session / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>django_session</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_WARGAME/tree/main/MISC" target="_blank" rel="noopener noreferrer" aria-label="2회차 MISC / MJSEC-MJU/MSG_CTF_WARGAME GitHub" title="MJSEC-MJU/MSG_CTF_WARGAME GitHub" class="github-link"><span>2회차 MISC</span></a></div></div><details class="resource-details"><summary>화면과 자료</summary><div class="link-row" aria-label="관련 링크"><a href="assets/msg-ctf-hero.png" target="_blank" rel="noopener noreferrer">대회 화면</a>
-<a href="assets/msg-ctf-rank.png" target="_blank" rel="noopener noreferrer">대회 결과</a>
-<a href="assets/msg-ctf-discord.png" target="_blank" rel="noopener noreferrer">Discord 운영</a>
-<a href="assets/msgctf-arch.png" target="_blank" rel="noopener noreferrer">아키텍처</a>
-<a href="assets/msgctf-scoreboard.png" target="_blank" rel="noopener noreferrer">스코어보드</a>
-<a href="assets/msgctf-bot.png" target="_blank" rel="noopener noreferrer">봇 화면</a></div></details></div>
     </article><article class="archive-row" id="detail-mjsec">
       <p class="archive-year">2025</p>
       <div class="archive-copy"><h3><span class="brand-title"><svg class="brand-mark mjsec-mark" viewBox="96 96 320 320" width="42" height="42" aria-hidden="true" focusable="false"><image href="assets/brands/mjsec.png" width="512" height="512"/></svg><span>MJSEC Homepage &amp; LMS</span></span></h3><p>동아리 홈페이지와 학습 관리 서비스를 위한 배포 환경</p><p class="archive-role">PM / React·Vite / 배포 자동화 / 보안 검사 파이프라인</p><div class="link-set" role="group" aria-label="관련 링크"><div class="repository-links" role="group" aria-label="GitHub 저장소"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/MJSEC-MJU/MJSEC_LMS_FRONT" target="_blank" rel="noopener noreferrer" aria-label="홈페이지 / MJSEC-MJU/MJSEC_LMS_FRONT GitHub" title="MJSEC-MJU/MJSEC_LMS_FRONT GitHub" class="github-link"><span>홈페이지</span></a>
@@ -461,22 +674,10 @@
 <a href="assets/deldevtool-registry.png" target="_blank" rel="noopener noreferrer">정책 적용</a>
 <a href="assets/deldevtool-exe.png" target="_blank" rel="noopener noreferrer">배포 파일</a></div></details></div>
     </article>
-    </section><section class="section" id="achievements" aria-labelledby="awards-title">
-      <div class="section-heading"><h2 id="awards-title">수상과 대회</h2><p></p></div>
-      <div class="team-record"><div><h3>RubiyaLab</h3><p>2026년 합류</p></div><div><p>UofTCTF 2026 팀 8위 / 0xL4ugh CTF v5 팀 4위<br> 0xFUN CTF 2026 참가</p><div class="link-row" aria-label="관련 링크"><a href="https://ctftime.org/team/303159/" target="_blank" rel="noopener noreferrer" aria-label="팀 대회 기록 / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>팀 대회 기록</span></a>
-<a href="https://rubiyalab.team/" target="_blank" rel="noopener noreferrer">팀 사이트</a></div></div></div>
-      <div class="awards-grid">
-        <article><p class="project-meta">2025 / 개인전</p><h3>감귤 CTF</h3><p class="award-result">1위</p><p>참가자 156명</p><div class="link-row" aria-label="관련 링크"><a href="https://dreamhack.io/ctf/766" target="_blank" rel="noopener noreferrer" aria-label="대회 기록 / Dreamhack" class="service-link"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16"><span>대회 기록</span></a></div></article>
-        <article><p class="project-meta">2025 / Web</p><h3>SPACE WAR URANUS</h3><p class="award-result">1위</p><p>Web 분야 개인전</p><div class="link-row" aria-label="관련 링크"><a href="https://ialleejy.tistory.com/54" target="_blank" rel="noopener noreferrer" aria-label="풀이 기록 / Tistory" class="service-link"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16"><span>풀이 기록</span></a>
-<a href="assets/ctf-uranus-web.png" target="_blank" rel="noopener noreferrer">Web 결과</a>
-<a href="assets/ctf-uranus-rank.png" target="_blank" rel="noopener noreferrer">순위표</a></div></article>
-        <article><p class="project-meta">2023 / 정보사령부</p><h3>보안경연대회</h3><p class="award-result">우수상</p><p>보안 도구와 정책 제안</p><div class="link-row" aria-label="관련 링크"><a href="assets/award.png" target="_blank" rel="noopener noreferrer">수상 기록</a></div></article>
-      </div>
-      <div class="writeups"><h3>대회 풀이 기록</h3><div class="link-set" role="group" aria-label="관련 링크"><div class="service-links" role="group" aria-label="Tistory"><span class="service-label"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16">Tistory</span><div class="link-row"><a href="https://ialleejy.tistory.com/55" target="_blank" rel="noopener noreferrer" aria-label="CCE 2025 / Tistory">CCE 2025</a>
-<a href="https://ialleejy.tistory.com/49" target="_blank" rel="noopener noreferrer" aria-label="HACKTHEON 2025 / Tistory">HACKTHEON 2025</a>
-<a href="https://ialleejy.tistory.com/11" target="_blank" rel="noopener noreferrer" aria-label="LG U+ 2024 / Tistory">LG U+ 2024</a></div></div></div></div>
-      <p class="participation-note">그 외 참가 / WhiteHat School CTF 2025, FIESTA 2024, CCE 일반부 2024·2025, CCE 공공부 2022·2023</p>
-    </section><section class="section" id="about" aria-labelledby="about-title">
+      </details>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
       <div class="section-heading"><h2 id="about-title">학력과 기술</h2><p></p></div>
       <div class="about-grid">
         <dl class="education" id="education">
@@ -511,6 +712,10 @@
 <a href="mailto:ialleejy@gmail.com" aria-label="이메일 / ialleejy@gmail.com" class="service-link"><img class="link-icon link-icon--mail" src="assets/brands/mail.svg" alt="" width="16" height="16"><span>이메일</span></a></div>
     </section>
   </main>
-  <footer class="wrap site-footer"><span>© 2026 ialleejy</span><span>2026년 9월 업데이트</span><a href="#top">맨 위로 ↑</a></footer>
+  <dialog class="media-dialog" aria-labelledby="media-title" aria-describedby="media-caption">
+    <div class="viewer-head"><h2 id="media-title"></h2><button class="viewer-close" type="button">닫기 <span aria-hidden="true">×</span></button></div>
+    <div class="viewer-content"></div><p id="media-caption"></p>
+  </dialog>
+  <footer class="wrap site-footer"><span>© 2026 ialleejy</span><span>2026년 11월 업데이트</span><a href="#top">맨 위로 ↑</a></footer>
 </body>
 </html>
