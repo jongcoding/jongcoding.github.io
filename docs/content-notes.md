@@ -47,7 +47,7 @@ Its authentication wall prevented direct profile review, so the relevant additio
 ## Editorial decisions
 
 - Lead with the original portrait and the owner's research in web zero-days, cloud service authentication and data access. The ENKI WhiteHat role precedes selected work. GnawLab uses the supplied Las Vegas stage photograph and links to the Demo Labs programme. The DEF CON CTF finalist credit appears under Awards and competitions before the collapsed project archive
-- Show both names in the opening profile. The local-language name is the primary heading and the handle remains in the site navigation
+- Use IALLEEJY as the profile heading and navigation wordmark in both languages. Show the local-language name first on the line below the heading, followed by the alternate form
 - Separate the seventh-place qualifier result from finals participation without implying a finals ranking
 - Describe ENKI work through web and cloud security research, vulnerability analysis and research environment engineering
 - Separate Experience from Activities in both the page structure and navigation

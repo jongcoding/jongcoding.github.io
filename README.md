@@ -1,4 +1,4 @@
-# ialleejy / Jong-Yun Lee
+# IALLEEJY / Jong-Yun Lee
 
 Personal portfolio for web and cloud security research, CTF infrastructure, and selected engineering projects
 
