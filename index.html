@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>ialleejy / Jong-Yun Lee / Security Research &amp; Cloud Platforms</title>
-  <meta name="description" content="Security researcher at ENKI WhiteHat / DEF CON 34 CTF finalist and Demo Labs speaker / Building MSGCTF Cloud Platform">
+  <title>ialleejy / Jong-Yun Lee / Web Zero-Day Research and Cloud Security</title>
+  <meta name="description" content="Jong-Yun Lee is a security researcher at ENKI WhiteHat studying web zero-days, cloud service authentication and data access permissions.">
   <link rel="canonical" href="https://jongcoding.github.io/">
   <link rel="alternate" hreflang="en" href="https://jongcoding.github.io/">
   <link rel="alternate" hreflang="ko" href="https://jongcoding.github.io/index_ko.html">
   <link rel="alternate" hreflang="x-default" href="https://jongcoding.github.io/">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="ialleejy / Jong-Yun Lee / Security Research &amp; Cloud Platforms">
-  <meta property="og:description" content="Security researcher at ENKI WhiteHat / DEF CON 34 CTF finalist and Demo Labs speaker / Building MSGCTF Cloud Platform">
+  <meta property="og:title" content="ialleejy / Jong-Yun Lee / Web Zero-Day Research and Cloud Security">
+  <meta property="og:description" content="Jong-Yun Lee is a security researcher at ENKI WhiteHat studying web zero-days, cloud service authentication and data access permissions.">
   <meta property="og:url" content="https://jongcoding.github.io/">
   <meta property="og:image" content="https://jongcoding.github.io/assets/profile.jpg">
   <meta property="og:image:alt" content="Jong-Yun Lee">
@@ -24,6 +24,10 @@
   <link rel="stylesheet" href="assets/portfolio.css?v=08ca866d40">
   <link rel="stylesheet" href="assets/portfolio-motion.css?v=6b5741100b">
   <link rel="stylesheet" href="assets/portfolio-platform.css?v=977d9ee5e8">
+  <link rel="stylesheet" href="assets/portfolio-studio.css?v=aeb5fb15aa">
+  <link rel="stylesheet" href="assets/msg-opening.css?v=2634f9a86b">
+  <script defer src="assets/msg-opening.js?v=4ee8736338"></script>
+  <script defer src="assets/portfolio-gallery.js?v=be3751ea73"></script>
   <script src="assets/portfolio-motion.js?v=1c24c998a8" defer></script>
 </head>
 <body id="top">
@@ -33,11 +37,24 @@
       <a class="wordmark" href="#top" aria-label="ialleejy">ialleejy</a>
       <div class="header-right">
         <nav class="nav" aria-label="Main navigation">
-          <a href="#projects">Work</a>
           <a href="#experience">Experience</a>
+          <a href="#projects">Work</a>
+          <a href="#fieldwork">ENKI CTFs</a>
+          <a href="#operations">University CTFs</a>
           <a href="#activities">Activities</a>
+          <a href="#teaching">Teaching</a>
           <a class="about-nav" href="#about">About</a>
         </nav>
+        <details class="mobile-menu">
+          <summary>Menu<span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Mobile navigation"><a href="#experience">Experience</a>
+          <a href="#projects">Work</a>
+          <a href="#fieldwork">ENKI CTF authoring and operations</a>
+          <a href="#operations">Inter-university CTF operations</a>
+          <a href="#activities">Activities</a>
+          <a href="#teaching">Teaching</a>
+          <a class="about-nav" href="#about">About</a></nav>
+        </details>
         <nav class="language-switch" aria-label="Language">
           <a href="index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
           <a href="index_ko.html" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
@@ -46,59 +63,97 @@
     </div>
   </header>
   <main class="wrap" id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="intro-title">
-      <div class="hero-text">
-        <h1 id="intro-title">ialleejy</h1>
-        <p class="hero-identity">Jong-Yun Lee<span>이종윤</span></p>
-        <p class="hero-role">Web &amp; cloud security researcher</p>
-        <p class="hero-copy">Web and cloud security research at ENKI WhiteHat<br> Currently designing and building MSGCTF Cloud Platform with the team</p>
+    <section class="profile-intro" aria-labelledby="intro-title">
+      <img class="profile-portrait" src="assets/profile.jpg" fetchpriority="high" width="413" height="531" alt="Jong-Yun Lee">
+      <div class="profile-identity">
+        <p class="profile-discipline">Web and cloud security researcher</p>
+        <h1 id="intro-title">Jong-Yun Lee</h1>
+        <p class="other-name" lang="ko">이종윤</p>
+      </div>
+      <div class="profile-introduction">
+        <p class="profile-description">At ENKI WhiteHat, I look for zero-day vulnerabilities in web authentication. In the cloud, I study how services authenticate to one another and which data each can access</p>
         <div class="hero-links"><div class="link-row" aria-label="Contact &amp; profiles"><a href="https://github.com/jongcoding" target="_blank" rel="noopener noreferrer" aria-label="jongcoding GitHub" title="jongcoding GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>GitHub</span></a>
 <a href="https://www.linkedin.com/in/jongyun-lee-753747122/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="service-link"><img class="link-icon link-icon--linkedin" src="assets/brands/linkedin.png" alt="" width="16" height="16"><span>LinkedIn</span></a>
 <a href="https://ialleejy.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="Blog / Tistory" class="service-link"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16"><span>Blog</span></a>
 <a href="mailto:ialleejy@gmail.com" aria-label="Email / ialleejy@gmail.com" class="service-link"><img class="link-icon link-icon--mail" src="assets/brands/mail.svg" alt="" width="16" height="16"><span>Email</span></a></div></div>
       </div>
-      <figure class="portrait">
-        <img src="assets/profile.jpg" alt="Portrait of Jong-Yun Lee" width="413" height="531" fetchpriority="high">
-      </figure>
     </section>
 
-    <section class="highlights" aria-label="Selected highlights">
-      <article id="defcon34">
-        <p class="eyebrow">2026</p>
-        <h2>DEF CON 34 <span>CTF Finals</span></h2>
-        <p>Competed in the finals with The Seoul Sauna Shogunate</p>
-        <p class="highlight-note">7th in the qualifier / 8,641 points</p>
-        <div class="link-row" aria-label="Related links"><a href="https://ctftime.org/event/3205/" target="_blank" rel="noopener noreferrer" aria-label="Qualifier results / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>Qualifier results</span></a>
-<a href="https://defcon.org/html/links/dc-ctf.html" target="_blank" rel="noopener noreferrer">DEF CON CTF</a></div>
-      </article>
-      <article id="demolabs">
-        <p class="eyebrow">2026</p>
-        <h2>DEF CON 34 <span>Demo Labs</span></h2>
-        <p>Presented GnawLab, an open-source AWS security lab</p>
-        <p class="highlight-note">August 7 &amp; 8 / Las Vegas Convention Center</p>
-        <div class="link-row" aria-label="Related links"><a href="https://info.defcon.org/defcon34/content/66504" target="_blank" rel="noopener noreferrer">Talk on Hacker Tracker</a>
-<a href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer">Speaker profile</a></div>
+    <section class="section career-strip" id="experience" aria-labelledby="experience-title">
+      <div class="career-date">
+        <h2 id="experience-title">Experience</h2>
+        <p><time datetime="2026-03">Mar 2026</time> to present</p>
+      </div>
+      <article class="career-job" id="enki">
+        <div class="career-employer">
+          <img src="assets/brands/enki.svg" width="1278" height="582" alt="">
+          <div><h3><span class="sr-only">ENKI WhiteHat </span>Security Researcher</h3><p>Content Team</p></div>
+        </div>
+        <div class="career-focus">
+          <p>I write challenges and help run security competitions, alongside research into web authentication and cloud permissions</p>
+          <details class="career-more">
+            <summary>Role details</summary>
+          <dl class="workstreams">
+            <div><dt>CTF challenge authoring and operations</dt><dd>Design and review Web challenges and help run qualifying and final rounds</dd></div>
+            <div><dt>Cloud &amp; AI agent security</dt><dd>Researched trust boundaries across applications and cloud services, including AWS Bedrock Agents, RAG knowledge bases, OIDC flows and IAM trust policies</dd></div>
+            <div><dt>Web security &amp; vulnerability research</dt><dd>Analyzed web application architectures and authentication flows, researching vulnerability conditions and impact</dd></div>
+            <div><dt>Research environments &amp; validation</dt><dd>Built Docker, Compose and Nginx research environments, validated vulnerability reproduction conditions and service behavior, and documented findings</dd></div>
+          </dl>
+          <a class="career-credit" href="#fieldwork">ENKI competition credits<span aria-hidden="true">↓</span></a>
+            <a class="career-credit" href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer">Speaker profile <span class="outward" aria-hidden="true">↗</span></a>
+          </details>
+        </div>
       </article>
     </section>
 
     <section class="section" id="projects" aria-labelledby="work-title">
-      <div class="section-heading"><h2 id="work-title">Selected projects</h2><p></p></div>
+      <div class="section-heading work-heading">
+        <h2 id="work-title">Selected work</h2>
+        <nav class="work-index" aria-label="Selected projects index">
+          <a href="#msgctf">MSG CTF</a><a href="#detail-gnawlab">GnawLab</a><a href="#detail-weave">WEAVE</a><a href="#dbreach">DBREACH</a>
+        </nav>
+      </div>
       <article class="feature" id="msgctf">
-        <div class="feature-main">
-          <div class="feature-copy">
-            <div class="feature-summary">
-            <p class="project-meta"><span class="status">In progress</span><span>2026</span></p>
-            <div class="project-brand"><svg class="brand-mark msgctf-mark" viewBox="231 321 792 581" aria-hidden="true" focusable="false"><image href="assets/brands/msgctf-2026.png" width="1254" height="1254"/></svg><h3>MSGCTF<br> <span>Cloud Platform</span></h3></div>
-            <p class="project-description">A multi-cloud CTF platform for competition operations, challenge delivery and isolated instances</p>
-            <a href="https://github.com/MSG-CTF" target="_blank" rel="noopener noreferrer" aria-label="MSG-CTF / MSG-CTF GitHub" title="MSG-CTF GitHub" class="feature-link github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>MSG-CTF</span></a>
-            </div>
-            <dl class="contribution">
-              <div><dt>My role</dt><dd>Architecture design &amp; integration review<br> Instance lifecycle &amp; operational validation</dd></div>
-              <div><dt>Cloud</dt><dd><a href="https://github.com/MSG-CTF/resource-broker/tree/staging/app/adapters" target="_blank" rel="noopener noreferrer" aria-label="AWS / Azure / GCP / MSG-CTF/resource-broker GitHub" title="MSG-CTF/resource-broker GitHub" class="github-link"><span>AWS / Azure / GCP</span></a></dd></div>
-              <div><dt>Scope</dt><dd>Isolated runtimes / CI/CD / Monitoring / KOTH scoring</dd></div>
-            </dl>
+        <header class="msg-lead">
+          <div class="cloud-brief">
+            <p class="case-kicker"><img src="assets/msg-2026-wordmark.webp" width="783" height="571" alt="MSG CTF"><span><time datetime="2026-11-08">2026.11.08</time><br>Platform PM</span></p>
+            <h3><span class="sr-only">MSG CTF 2026 </span>A multi-cloud CTF,<br><em>₩0</em> in cloud costs</h3>
+            <p class="brief-copy">75 teams competed for 12 hours. Credits from AWS, Azure and GCP covered the full event-day cloud bill</p>
+            <div class="brief-actions"><a class="essay-link" href="https://ialleejy.tistory.com/72" target="_blank" rel="noopener noreferrer">Read my cloud build notes <span class="outward" aria-hidden="true">↗</span></a><a class="flow-link" href="#provisioning">See instance provisioning <span aria-hidden="true">↓</span></a></div>
           </div>
-          <div class="feature-preview"><figure class="project-film film-msgctf platform-film" data-film="msgctf" data-state="ready" data-duration="24000">
+          <figure class="opening-media" data-opening>
+            <div class="opening-image">
+              <img src="assets/msg-2026-intro-poster.webp" srcset="assets/msg-2026-intro-small.webp 800w, assets/msg-2026-intro-poster.webp 1600w"
+                 sizes="(max-width: 760px) 94vw, (max-width: 1400px) 55vw, 722px" width="1600" height="900" alt="The official MSG CTF 2026 logo in the autumn plaza" loading="lazy">
+              <div class="opening-stage" aria-hidden="true" hidden></div>
+            </div>
+            <div class="opening-control">
+              <a class="opening-still-link" href="assets/msg-opening/board.webp"><span class="opening-play" aria-hidden="true"></span>View the player board</a>
+              <button type="button" class="opening-run" hidden aria-describedby="opening-description"
+                data-play="Play the board entrance" data-loading="Loading the entrance" data-skip="Skip to the board"
+                data-replay="Replay the entrance" data-return="Back to the logo"
+                data-finished="The player board is open"><span class="opening-play" aria-hidden="true"></span><span class="opening-label">Play the board entrance</span></button>
+            </div>
+            <figcaption class="sr-only" id="opening-description">Maple leaves return to the official logo. The curtain lifts and the board appears clockwise from START</figcaption>
+            <span class="sr-only" role="status" data-opening-status></span>
+          </figure>
+        </header>
+        <div class="cloud-notes">
+          <div><h4>Pooling cloud resources</h4><p>Connected accounts from ten contributors and allocated resources across three providers</p></div>
+          <div><h4>Isolated Kubernetes deployments</h4><p>Used K3s to provision isolated challenge instances on demand for each team</p></div>
+          <div><h4>Handling Windows resets</h4><p>Pooled 33 Windows VMs on Azure and queued submissions by team during four-minute resets</p></div>
+        </div>
+        <div class="case-materials">
+          <div class="media-thumbs">
+            <a data-view-media data-kind="image" data-title="MSG CTF competition floor" data-description="Teams competing at the venue on 8 November 2026" href="assets/msg-2026-hall.webp"><img src="assets/msg-2026-hall-small.webp" width="960" height="540" alt="" loading="lazy">Competition floor</a>
+            <a data-view-media data-kind="image" data-title="MSG CTF scoreboards" data-description="The live displays show scoring trends for the external and internal tracks" href="assets/msg-2026-scores.webp"><img src="assets/msg-2026-scores.webp" width="960" height="540" alt="" loading="lazy">Scoreboards</a>
+          </div>
+          <div class="case-actions"><a href="https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/cloud-cost.md" target="_blank" rel="noopener noreferrer">Event-day billing <span class="outward" aria-hidden="true">↗</span></a><a href="https://msg-ctf.github.io/" target="_blank" rel="noopener noreferrer">Event archive<span class="outward" aria-hidden="true">↗</span></a><a href="https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/platform.md#개인별-기여-기록" target="_blank" rel="noopener noreferrer">Team credits<span class="outward" aria-hidden="true">↗</span></a></div>
+        </div>
+        <details class="case-architecture">
+          <summary><span>Cloud deployment flow and integration code</span></summary>
+          <div class="architecture-body">
+            <div><figure id="provisioning" class="project-film film-msgctf platform-film" data-film="msgctf" data-state="ready" data-duration="24000">
       <div class="film-stage platform-stage">
         <div class="platform-scenes"><section class="platform-scene platform-scene-0 motion" data-scene="0" style="--motion: platform-scene-1" aria-label="Build"><div class="scene-copy"><p class="scene-service" data-role-name="DevSecOps">DevSecOps</p><h4>Validate, build and publish</h4><div class="scene-roles" aria-label="Services involved"><span data-role-name="Backend">Backend</span></div></div><div class="pipeline-visual build-visual"><ol class="pipeline-flow"><li><span class="phase-marker"><span class="motion phase-check" style="--motion: build-gate-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></span><span>Source check</span></li><li><span class="phase-marker"><span class="motion phase-check" style="--motion: build-gate-2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></span><span>Build / scan</span></li><li><span class="phase-marker"><span class="motion phase-check" style="--motion: build-gate-3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span></span><span>Publish</span></li></ol><svg class="pipeline-drawing" viewBox="0 0 560 360" role="img" aria-label="DevSecOps builds source into layered container images, scans them and publishes images and an SBOM">
       <path class="transport-guide" d="M123 163h101M363 163h70"/>
@@ -152,8 +207,15 @@
         <div class="platform-steps" role="group" aria-label="Choose a preview scene"><button class="platform-step" type="button" data-seek="5400" data-scene-select="0" aria-pressed="true" hidden><span class="step-number">01</span><span>Build</span><span class="step-progress motion" style="--motion: platform-progress-1" aria-hidden="true"></span></button><button class="platform-step" type="button" data-seek="11400" data-scene-select="1" aria-pressed="false" hidden><span class="step-number">02</span><span>Broker</span><span class="step-progress motion" style="--motion: platform-progress-2" aria-hidden="true"></span></button><button class="platform-step" type="button" data-seek="17400" data-scene-select="2" aria-pressed="false" hidden><span class="step-number">03</span><span>Schedule</span><span class="step-progress motion" style="--motion: platform-progress-3" aria-hidden="true"></span></button><button class="platform-step" type="button" data-seek="23400" data-scene-select="3" aria-pressed="false" hidden><span class="step-number">04</span><span>Observe</span><span class="step-progress motion" style="--motion: platform-progress-4" aria-hidden="true"></span></button></div>
       </div>
       <figcaption><span id="msgctf-film-caption">Illustrated platform workflow</span><button type="button" hidden aria-describedby="msgctf-film-caption" data-play="Play preview" data-pause="Pause" data-resume="Resume" data-replay="Replay"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>Play preview</span></button></figcaption>
-    </figure><details class="platform-overview"><summary>View all roles and connections</summary><dl><div><dt>Frontend</dt><dd><p>Participant and admin interfaces and execution requests</p><span>Backend</span></dd></div><div><dt>Backend</dt><dd><p>Authentication, teams, scores and releases</p><span>Frontend / DevSecOps / Scheduler</span></dd></div><div><dt>DevSecOps</dt><dd><p>Validation, image builds, security scans, SBOM and release artifacts</p><span>GitHub Actions / GHCR / Backend / Runtime</span></dd></div><div><dt>Resource Broker</dt><dd><p>Shared inventory, candidate queries and capacity reservations</p><span>AWS / Azure / GCP / Scheduler</span></dd></div><div><dt>Scheduler</dt><dd><p>Candidate selection, reservations, Runtime operations and instance lifecycle</p><span>Backend / Resource Broker / Runtime / Monitoring</span></dd></div><div><dt>Runtime</dt><dd><p>Workload creation and container and network isolation</p><span>Scheduler / DevSecOps / Monitoring</span></dd></div><div><dt>Monitoring</dt><dd><p>Health observation and recovery signals</p><span>Backend / Runtime / Resource Broker / Scheduler</span></dd></div></dl></details></div>
-        </div>
+    </figure></div>
+            <div class="architecture-copy">
+              <p>These four scenes trace the original platform design. At the event, the two tracks ran separate backends and shared the scheduler and cloud resource management services</p>
+              <a href="https://msg-ctf.github.io/platform.html" target="_blank" rel="noopener noreferrer">Event architecture <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/MSG-CTF/resource-broker/tree/staging/app/adapters" target="_blank" rel="noopener noreferrer">AWS, Azure and GCP adapters<span class="outward" aria-hidden="true">↗</span></a>
+              <details class="platform-overview"><summary>View all roles and connections</summary><dl><div><dt>Frontend</dt><dd><p>Participant and admin interfaces and execution requests</p><span>Backend</span></dd></div><div><dt>Backend</dt><dd><p>Authentication, teams, scores and releases</p><span>Frontend / DevSecOps / Scheduler</span></dd></div><div><dt>DevSecOps</dt><dd><p>Validation, image builds, security scans, SBOM and release artifacts</p><span>GitHub Actions / GHCR / Backend / Runtime</span></dd></div><div><dt>Resource Broker</dt><dd><p>Shared inventory, candidate queries and capacity reservations</p><span>AWS / Azure / GCP / Scheduler</span></dd></div><div><dt>Scheduler</dt><dd><p>Candidate selection, reservations, Runtime operations and instance lifecycle</p><span>Backend / Resource Broker / Runtime / Monitoring</span></dd></div><div><dt>Runtime</dt><dd><p>Workload creation and container and network isolation</p><span>Scheduler / DevSecOps / Monitoring</span></dd></div><div><dt>Monitoring</dt><dd><p>Health observation and recovery signals</p><span>Backend / Runtime / Resource Broker / Scheduler</span></dd></div></dl></details>
+            </div>
+          </div>
+        </details>
         <div class="feature-repositories">
           <p class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</p>
           <div class="link-row" aria-label="MSGCTF component repositories"><a href="https://github.com/MSG-CTF/front-team" target="_blank" rel="noopener noreferrer" aria-label="Frontend / MSG-CTF/front-team GitHub" title="MSG-CTF/front-team GitHub" class="github-link"><span>Frontend</span></a>
@@ -164,9 +226,33 @@
 <a href="https://github.com/MSG-CTF/msgctf-devsecops" target="_blank" rel="noopener noreferrer" aria-label="DevSecOps / MSG-CTF/msgctf-devsecops GitHub" title="MSG-CTF/msgctf-devsecops GitHub" class="github-link"><span>DevSecOps</span></a>
 <a href="https://github.com/MSG-CTF/sentinel" target="_blank" rel="noopener noreferrer" aria-label="Monitoring / MSG-CTF/sentinel GitHub" title="MSG-CTF/sentinel GitHub" class="github-link"><span>Monitoring</span></a></div>
         </div>
+        <p class="case-credit">Photography by the MSG CTF organizers · board by the MSG CTF frontend team <a href="https://github.com/MSG-CTF/msg-ctf.github.io/blob/main/docs/asset-sources.md" target="_blank" rel="noopener noreferrer">Media credits<span class="outward" aria-hidden="true">↗</span></a></p>
       </article>
 
       <article class="project-row" id="detail-gnawlab">
+        <div class="project-copy">
+          <p class="project-meta">2026 / DEF CON 34 Demo Labs</p>
+          <h3 class="wordmark-title gnawlab-wordmark"><img src="assets/gnawlab.png" alt="" width="1194" height="432"><span class="sr-only">GnawLab</span></h3>
+          <p>I contributed the Bedrock Agent scenario to GnawLab, a Terraform lab based on real AWS incidents. We took it to DEF CON 34 Demo Labs in Las Vegas to show where retrieved documents meet an agent’s permissions</p>
+          <p class="role-line">Research and presentation <span>AWS Bedrock · RAG · Terraform</span></p>
+          <div class="link-row" aria-label="Related links"><a href="https://github.com/Beaver-Dam-Community/GnawLab" target="_blank" rel="noopener noreferrer" aria-label="Beaver-Dam-Community/GnawLab GitHub" title="Beaver-Dam-Community/GnawLab GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>Code</span></a>
+<a href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer">Speaker profile</a></div>
+        </div>
+      <figure class="stage-record" id="demolabs" aria-labelledby="stage-title">
+        <a class="stage-photo" href="assets/defcon34-demolabs.webp" data-view-media data-kind="image"
+           data-title="Speaking at DEF CON 34 Demo Labs" data-description="Jong-Yun Lee at the lectern beside the GnawLab architecture slide in Las Vegas" aria-label="Enlarge the DEF CON 34 talk photograph">
+          <img src="assets/defcon34-demolabs.webp" srcset="assets/defcon34-demolabs-small.webp 810w, assets/defcon34-demolabs.webp 1616w"
+               sizes="(max-width: 760px) 94vw, (max-width: 1400px) 52vw, 665px" width="1616" height="1080" alt="Jong-Yun Lee at the lectern beside the GnawLab architecture slide in Las Vegas" loading="lazy">
+          <span class="photo-expand" aria-hidden="true"></span>
+        </a>
+        <figcaption class="stage-caption">
+          <div><h4 id="stage-title"><a href="https://info.defcon.org/defcon34/content/66504" target="_blank" rel="noopener noreferrer">DEF CON 34 Demo Labs <span class="outward" aria-hidden="true">↗</span></a></h4>
+            <p>GnawLab co-presentation · Las Vegas Convention Center</p></div>
+          <p class="stage-date"><time datetime="2026-08-07">Aug 7</time> &amp; <time datetime="2026-08-08">8, 2026</time></p>
+        </figcaption>
+      </figure>
+        <details class="gnaw-diagram case-architecture">
+          <summary>View the AWS lab architecture</summary>
         <figure class="project-film film-gnawlab" data-film="gnawlab" data-state="ready" data-duration="12000">
       <div class="film-stage"><svg class="story-canvas branded-canvas" viewBox="0 0 560 376" role="img" aria-labelledby="gnawlab-story-title gnawlab-story-desc">
       <title id="gnawlab-story-title">From document context to agent authority</title><desc id="gnawlab-story-desc">A conceptual overview of the GnawLab research into document context, S3 knowledge sources, Bedrock Agents and execution permissions</desc>
@@ -214,17 +300,22 @@
         </g></g><g class="chapter chapter-1"><path class="chapter-track" d="M28 341h160"/><path class="motion chapter-fill" style="--motion: chapter-1" pathLength="100" d="M28 341h160"/><text x="28" y="364"><tspan class="chapter-number">01</tspan><tspan dx="10">Documents</tspan></text></g><g class="chapter chapter-2"><path class="chapter-track" d="M200 341h160"/><path class="motion chapter-fill" style="--motion: chapter-2" pathLength="100" d="M200 341h160"/><text x="200" y="364"><tspan class="chapter-number">02</tspan><tspan dx="10">Agent workflow</tspan></text></g><g class="chapter chapter-3"><path class="chapter-track" d="M372 341h160"/><path class="motion chapter-fill" style="--motion: chapter-3" pathLength="100" d="M372 341h160"/><text x="372" y="364"><tspan class="chapter-number">03</tspan><tspan dx="10">Trust boundary</tspan></text></g></svg></div>
       <figcaption><span id="gnawlab-film-caption">From document context to agent authority</span><button type="button" hidden aria-describedby="gnawlab-film-caption" data-play="Play preview" data-pause="Pause" data-resume="Resume" data-replay="Replay"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>Play preview</span></button></figcaption>
     </figure>
-        <div class="project-copy">
-          <p class="project-meta">2026</p>
-          <h3 class="wordmark-title gnawlab-wordmark"><img src="assets/gnawlab.png" alt="" width="1194" height="432"><span class="sr-only">GnawLab</span></h3>
-          <p>An open-source lab that recreates real-world AWS security incidents with Terraform<br> Contributed an AWS Bedrock Agent scenario and co-presented at DEF CON 34 Demo Labs</p>
-          <p class="role-line">Contribution <span>Trust boundaries between RAG knowledge bases and agents</span></p>
-          <div class="link-row" aria-label="Related links"><a href="https://github.com/Beaver-Dam-Community/GnawLab" target="_blank" rel="noopener noreferrer" aria-label="Beaver-Dam-Community/GnawLab GitHub" title="Beaver-Dam-Community/GnawLab GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>Code</span></a>
-<a href="https://info.defcon.org/defcon34/content/66504" target="_blank" rel="noopener noreferrer">Demo Labs talk</a></div>
-        </div>
+        </details>
       </article>
 
+      <div class="research-pair">
       <article class="project-row" id="detail-weave">
+        <div class="project-copy">
+          <p class="project-meta">2025 / WhiteHat School, 3rd cohort</p>
+          <h3 class="brand-title"><img class="brand-mark weave-mark" src="assets/brands/weave.png" alt="" width="137" height="137">WEAVE</h3>
+          <p>What happens when two components read the same input differently? I set the research scope and organized cases into five root-cause categories so readers could find related failures</p>
+          <p class="role-line">Research and taxonomy <span>Web Semantic Gap</span></p>
+          <div class="link-set" role="group" aria-label="Related links"><div class="repository-links" role="group" aria-label="GitHub repositories"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/WHS-webao/semantic_gap" target="_blank" rel="noopener noreferrer" aria-label="Research / WHS-webao/semantic_gap GitHub" title="WHS-webao/semantic_gap GitHub" class="github-link"><span>Research</span></a>
+<a href="https://github.com/WHS-webao/WHS-webao.github.io" target="_blank" rel="noopener noreferrer" aria-label="Website / WHS-webao/WHS-webao.github.io GitHub" title="WHS-webao/WHS-webao.github.io GitHub" class="github-link"><span>Website</span></a></div></div><div class="reference-links"><div class="link-row"><a href="https://semanticgap.mjsec.kr" target="_blank" rel="noopener noreferrer">Visit website</a></div></div></div>
+          <details class="resource-details"><summary>Screenshots &amp; materials</summary><div class="link-row" aria-label="Related links"><a href="assets/weave-site.png" target="_blank" rel="noopener noreferrer">Taxonomy</a>
+<a href="assets/weave-arch.png" target="_blank" rel="noopener noreferrer">Architecture</a>
+<a href="assets/weave-document.png" target="_blank" rel="noopener noreferrer">Research document</a></div></details>
+        </div>
         <figure class="project-film film-weave" data-film="weave" data-state="ready" data-duration="12000">
       <div class="film-stage"><svg class="story-canvas" viewBox="0 0 560 376" role="img" aria-labelledby="weave-story-title weave-story-desc">
       <title id="weave-story-title">From root causes to individual cases</title><desc id="weave-story-desc">A five-part Semantic Gap taxonomy and an HTTP Parameter Pollution case under syntax parsing and duplicate-key handling differences</desc>
@@ -283,20 +374,21 @@
             </g></g><g class="chapter chapter-1"><path class="chapter-track" d="M28 341h160"/><path class="motion chapter-fill" style="--motion: chapter-1" pathLength="100" d="M28 341h160"/><text x="28" y="364"><tspan class="chapter-number">01</tspan><tspan dx="10">Taxonomy</tspan></text></g><g class="chapter chapter-2"><path class="chapter-track" d="M200 341h160"/><path class="motion chapter-fill" style="--motion: chapter-2" pathLength="100" d="M200 341h160"/><text x="200" y="364"><tspan class="chapter-number">02</tspan><tspan dx="10">Case study</tspan></text></g><g class="chapter chapter-3"><path class="chapter-track" d="M372 341h160"/><path class="motion chapter-fill" style="--motion: chapter-3" pathLength="100" d="M372 341h160"/><text x="372" y="364"><tspan class="chapter-number">03</tspan><tspan dx="10">Semantic gap</tspan></text></g></svg></div>
       <figcaption><span id="weave-film-caption">From root causes to individual cases</span><button type="button" hidden aria-describedby="weave-film-caption" data-play="Play preview" data-pause="Pause" data-resume="Resume" data-replay="Replay"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>Play preview</span></button></figcaption>
     </figure>
-        <div class="project-copy">
-          <p class="project-meta">2025</p>
-          <h3 class="brand-title"><img class="brand-mark weave-mark" src="assets/brands/weave.png" alt="" width="137" height="137">WEAVE</h3>
-          <p>A knowledge platform for Semantic Gap vulnerabilities caused by differing interpretations between components<br> Defined the research scope and organized cases into a root-cause taxonomy</p>
-          <p class="role-line">Role <span>Research scope &amp; taxonomy / WhiteHat School, 3rd cohort</span></p>
-          <div class="link-set" role="group" aria-label="Related links"><div class="repository-links" role="group" aria-label="GitHub repositories"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/WHS-webao/semantic_gap" target="_blank" rel="noopener noreferrer" aria-label="Research / WHS-webao/semantic_gap GitHub" title="WHS-webao/semantic_gap GitHub" class="github-link"><span>Research</span></a>
-<a href="https://github.com/WHS-webao/WHS-webao.github.io" target="_blank" rel="noopener noreferrer" aria-label="Website / WHS-webao/WHS-webao.github.io GitHub" title="WHS-webao/WHS-webao.github.io GitHub" class="github-link"><span>Website</span></a></div></div><div class="reference-links"><div class="link-row"><a href="https://semanticgap.mjsec.kr" target="_blank" rel="noopener noreferrer">Visit website</a></div></div></div>
-          <details class="resource-details"><summary>Screenshots &amp; materials</summary><div class="link-row" aria-label="Related links"><a href="assets/weave-site.png" target="_blank" rel="noopener noreferrer">Taxonomy</a>
-<a href="assets/weave-arch.png" target="_blank" rel="noopener noreferrer">Architecture</a>
-<a href="assets/weave-document.png" target="_blank" rel="noopener noreferrer">Research document</a></div></details>
-        </div>
       </article>
 
       <article class="project-row" id="dbreach">
+        <div class="project-copy">
+          <p class="project-meta">Started 2024.12 / Undergraduate research</p>
+          <h3>DBREACH</h3>
+          <p>Would a compressed database give the same measurement twice? I built a MariaDB environment in Docker and recorded the variation between runs to study reproducibility</p>
+          <p class="role-line">Experiment design <span>MariaDB · Python · Docker</span></p>
+          <div class="link-row" aria-label="Related links"><a href="https://github.com/jongcoding/compression-side" target="_blank" rel="noopener noreferrer" aria-label="jongcoding/compression-side GitHub" title="jongcoding/compression-side GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>Code</span></a>
+<a href="https://www.notion.so/dbreach-attack-code-19110e1b513780388c51e433398afb36" target="_blank" rel="noopener noreferrer" aria-label="Research notes / Notion" class="service-link"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16"><span>Research notes</span></a>
+<a href="https://sp2023.ieee-security.org/" target="_blank" rel="noopener noreferrer">Reference: S&amp;P 2023</a></div>
+          <details class="resource-details"><summary>Screenshots &amp; materials</summary><div class="link-row" aria-label="Related links"><a href="assets/dbreach-setup.png" target="_blank" rel="noopener noreferrer">Experiment setup</a>
+<a href="assets/dbreach-loop.png" target="_blank" rel="noopener noreferrer">Measurement flow</a>
+<a href="assets/dbreach-group.png" target="_blank" rel="noopener noreferrer">Experiment record</a></div></details>
+        </div>
         <figure class="project-film film-dbreach" data-film="dbreach" data-state="ready" data-duration="12000">
       <div class="film-stage"><svg class="story-canvas" viewBox="0 0 560 376" role="img" aria-labelledby="dbreach-story-title dbreach-story-desc">
       <title id="dbreach-story-title">From experiment setup to reproducibility</title><desc id="dbreach-story-desc">A Docker-based MariaDB experiment setup, a conceptual illustration of data compression and a review of measurement noise and reproducibility conditions</desc>
@@ -331,61 +423,126 @@
           <rect filter="url(#dbreach-soft-shadow)" class="surface" x="28" y="132" width="504" height="188" rx="5"/><g class="motion experiment-record" style="--motion: last-1"><text class="record-number" x="48" y="168">01</text><text class="record-title" x="92" y="168">Environment</text><text class="record-detail" x="512" y="168" text-anchor="end">Docker / MariaDB</text><path class="story-rule" d="M48 190H512"/></g><g class="motion experiment-record" style="--motion: last-2"><text class="record-number" x="48" y="226">02</text><text class="record-title" x="92" y="226">Measurements</text><text class="record-detail" x="512" y="226" text-anchor="end">Noise and variability</text><path class="story-rule" d="M48 248H512"/></g><g class="motion experiment-record" style="--motion: last-3"><text class="record-number" x="48" y="284">03</text><text class="record-title" x="92" y="284">Reproducibility</text><text class="record-detail" x="512" y="284" text-anchor="end">Conditions and records</text></g></g></g><g class="chapter chapter-1"><path class="chapter-track" d="M28 341h160"/><path class="motion chapter-fill" style="--motion: chapter-1" pathLength="100" d="M28 341h160"/><text x="28" y="364"><tspan class="chapter-number">01</tspan><tspan dx="10">Setup</tspan></text></g><g class="chapter chapter-2"><path class="chapter-track" d="M200 341h160"/><path class="motion chapter-fill" style="--motion: chapter-2" pathLength="100" d="M200 341h160"/><text x="200" y="364"><tspan class="chapter-number">02</tspan><tspan dx="10">Compression</tspan></text></g><g class="chapter chapter-3"><path class="chapter-track" d="M372 341h160"/><path class="motion chapter-fill" style="--motion: chapter-3" pathLength="100" d="M372 341h160"/><text x="372" y="364"><tspan class="chapter-number">03</tspan><tspan dx="10">Review</tspan></text></g></svg></div>
       <figcaption><span id="dbreach-film-caption">From experiment setup to reproducibility</span><button type="button" hidden aria-describedby="dbreach-film-caption" data-play="Play preview" data-pause="Pause" data-resume="Resume" data-replay="Replay"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path class="play-icon" d="M4 2.5 12 8 4 13.5Z"/><path class="pause-icon" d="M5 3v10M11 3v10"/></svg><span>Play preview</span></button></figcaption>
     </figure>
-        <div class="project-copy">
-          <p class="project-meta">Started December 2024</p>
-          <h3>DBREACH</h3>
-          <p>Undergraduate research into size differences produced by database compression<br> Built a MariaDB environment with Docker and examined measurement noise and reproducibility</p>
-          <p class="role-line">Role <span>Research &amp; experiment setup / MariaDB, Python, Docker</span></p>
-          <div class="link-row" aria-label="Related links"><a href="https://github.com/jongcoding/compression-side" target="_blank" rel="noopener noreferrer" aria-label="jongcoding/compression-side GitHub" title="jongcoding/compression-side GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>Code</span></a>
-<a href="https://www.notion.so/dbreach-attack-code-19110e1b513780388c51e433398afb36" target="_blank" rel="noopener noreferrer" aria-label="Research notes / Notion" class="service-link"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16"><span>Research notes</span></a>
-<a href="https://sp2023.ieee-security.org/" target="_blank" rel="noopener noreferrer">Reference: S&amp;P 2023</a></div>
-          <details class="resource-details"><summary>Screenshots &amp; materials</summary><div class="link-row" aria-label="Related links"><a href="assets/dbreach-setup.png" target="_blank" rel="noopener noreferrer">Experiment setup</a>
-<a href="assets/dbreach-loop.png" target="_blank" rel="noopener noreferrer">Measurement flow</a>
-<a href="assets/dbreach-group.png" target="_blank" rel="noopener noreferrer">Experiment record</a></div></details>
-        </div>
       </article>
+      </div>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><h2 id="experience-title">Experience</h2><p></p></div>
-      <article class="job" id="enki">
-        <div class="job-heading">
-          <p class="project-meta">March 2026 ~ Present</p>
-          <h3 class="wordmark-title enki-wordmark"><img src="assets/brands/enki.svg" alt="" width="1300" height="670"><span class="sr-only">ENKI WhiteHat</span></h3>
-          <p class="job-role">Security Researcher<br> Content Team</p>
-          <a href="https://info.defcon.org/defcon34/people/67239" target="_blank" rel="noopener noreferrer" class="text-link">Public speaker profile</a>
-        </div>
-        <div class="job-body">
-          <dl class="workstreams">
-            <div><dt>Web security &amp; vulnerability research</dt><dd>Analyzed web application architectures and authentication flows, researching vulnerability conditions and impact</dd></div>
-            <div><dt>Cloud &amp; AI agent security</dt><dd>Researched trust boundaries across applications and cloud services, including AWS Bedrock Agents, RAG knowledge bases, OIDC flows and IAM trust policies</dd></div>
-            <div><dt>Research environments &amp; validation</dt><dd>Built Docker, Compose and Nginx research environments, validated vulnerability reproduction conditions and service behavior, and documented findings</dd></div>
-          </dl>
-          <div class="challenge-grid" aria-label="Authored CTF challenges">
-            <div>
-              <p class="challenge-event">CODEGATE 2026</p>
-              <h4>Sealed Board</h4>
-              <p>Web challenge author / Qualifier, March 28</p>
-              <div class="link-row" aria-label="Related links"><a href="http://ctf.codegate.org/" target="_blank" rel="noopener noreferrer">Competition</a>
-<a href="https://ctftime.org/event/3131" target="_blank" rel="noopener noreferrer" aria-label="CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>CTFtime</span></a></div>
-            </div>
-            <div>
-              <p class="challenge-event">HACKTHEON Sejong 2026</p>
-              <h4>Phantompass / Observatory</h4>
-              <p>Two Web challenges / Qualifier, April 25</p>
-              <div class="link-row" aria-label="Related links"><a href="https://hacktheon.org/y2026/eng" target="_blank" rel="noopener noreferrer">Competition</a>
-<a href="https://ctftime.org/event/3199/" target="_blank" rel="noopener noreferrer" aria-label="CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>CTFtime</span></a></div>
-            </div>
-          </div>
-          <p class="authorship-note" id="cce"><strong>CCE 2026</strong><span>Authored Web challenges for the qualifier and finals</span></p>
-        </div>
-      </article>
-
-
+    <section class="section fieldwork" id="fieldwork" aria-labelledby="fieldwork-title">
+      <div class="section-heading field-heading">
+        <h2 id="fieldwork-title">ENKI CTF authoring and operations</h2><div class="field-tools"><span>2026</span></div>
+      </div>
+      <table class="event-table" aria-labelledby="fieldwork-title">
+        <colgroup><col class="event-name-col"><col class="event-schedule-col"><col></colgroup>
+        <thead><tr><th scope="col">Competition</th><th scope="col">Schedule</th><th scope="col">Contribution</th></tr></thead>
+        <tbody id="codegate">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark competition-wordmark"><img src="assets/competitions/codegate-wordmark.png" width="780" height="124" loading="lazy" alt=""></span>
+                <span>CODEGATE</span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-03-28">Mar 28</time></span> <span class="event-stage">Online qualifier</span></td>
+            <td class="event-work" rowspan="2">Authored Web challenges</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-23">Jul 23</time> to <time datetime="2026-07-24">24</time></span> <span class="event-stage">Finals</span></td>
+          </tr>
+        </tbody>
+        <tbody id="hacktheon">
+          <tr>
+            <th scope="rowgroup" rowspan="3">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/hacktheon.png" width="500" height="108" loading="lazy" alt=""></span>
+                <span>HACKTHEON Sejong</span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-04-25">Apr 25</time></span> <span class="event-stage">Online qualifier</span></td>
+            <td class="event-work">Authored two Web challenges</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-09">Jul 9</time></span> <span class="event-stage">Finals</span></td>
+            <td class="event-work">Authored a Web challenge</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-10">Jul 10</time></span> <span class="event-stage">Review session</span></td>
+            <td class="event-work">Presented the finals walkthrough</td>
+          </tr>
+        </tbody>
+        <tbody id="gntp">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/sector.webp" width="270" height="270" loading="lazy" alt=""></span>
+                <span>SECTOR<small>Gyeongnam Technopark</small></span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-13">Jul 13</time> to <time datetime="2026-07-14">14</time></span> <span class="event-stage">Authoring dates</span></td>
+            <td class="event-work" rowspan="2">Authored a Web challenge</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-07-14">Jul 14</time></span> <span class="event-stage">Finals in Gimhae</span></td>
+          </tr>
+        </tbody>
+        <tbody id="cce">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/cce.png" width="256" height="225" loading="lazy" alt=""></span>
+                <span>CCE<small>Cyber Conflict Exercise</small></span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-08-22">Aug 22</time></span> <span class="event-stage">Online qualifier</span></td>
+            <td class="event-work">Authored two Web challenges</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-09-17">Sep 17</time></span> <span class="event-stage">Finals</span></td>
+            <td class="event-work">Developed a Live Fire scenario</td>
+          </tr>
+        </tbody>
+        <tbody id="fiesta">
+          <tr>
+            <th scope="rowgroup" rowspan="1">
+              <span class="event-identity">
+                <span class="competition-mark"><img src="assets/competitions/fiesta.png" width="404" height="120" loading="lazy" alt=""></span>
+                <span>FIESTA<small>Financial Security Institute</small></span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-10-03">Oct 3</time></span> <span class="event-stage">Online finals</span></td>
+            <td class="event-work">Authored a King of the Hill challenge</td>
+          </tr>
+        </tbody>
+        <tbody id="acdc">
+          <tr>
+            <th scope="rowgroup" rowspan="2">
+              <span class="event-identity">
+                <span class="competition-mark competition-wordmark"><img src="assets/competitions/acdc-wordmark.png" width="780" height="119" loading="lazy" alt=""></span>
+                <span>ACDC</span>
+              </span>
+            </th>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-10-30">Oct 30</time></span> <span class="event-stage">Authoring date</span></td>
+            <td class="event-work" rowspan="2">Authored a Web/AI/cloud challenge and a King of the Hill challenge</td>
+          </tr>
+          <tr>
+            <td class="event-schedule"><span class="event-date"><time datetime="2026-10-31">Oct 31</time></span> <span class="event-stage">Online qualifier</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <details class="resource-details event-sources"><summary>Programmes and results</summary><div class="link-row"><a href="https://ctftime.org/event/3131" target="_blank" rel="noopener noreferrer">CODEGATE · CTFtime<span class="outward" aria-hidden="true">↗</span></a><a href="https://www.hacktheon.org/y2026/p2/c1/" target="_blank" rel="noopener noreferrer">HACKTHEON Sejong<span class="outward" aria-hidden="true">↗</span></a><a href="https://ctftime.org/event/3199/" target="_blank" rel="noopener noreferrer">HACKTHEON · CTFtime<span class="outward" aria-hidden="true">↗</span></a><a href="https://ctftime.org/event/3292/" target="_blank" rel="noopener noreferrer">CODEGATE finals <span class="outward" aria-hidden="true">↗</span></a><a href="https://www.hacktheon.org/y2026/" target="_blank" rel="noopener noreferrer">HACKTHEON programme <span class="outward" aria-hidden="true">↗</span></a><a href="https://cybersummit.kr/cce/overview" target="_blank" rel="noopener noreferrer">CCE <span class="outward" aria-hidden="true">↗</span></a><a href="https://www.fsec.or.kr/bbs/detail?bbsNo=12033&amp;menuNo=69" target="_blank" rel="noopener noreferrer">FIESTA <span class="outward" aria-hidden="true">↗</span></a><a href="https://eiec.kdi.re.kr/policy/materialView.do?num=284664" target="_blank" rel="noopener noreferrer">CODEGATE results <span class="outward" aria-hidden="true">↗</span></a><a href="https://gntp-sector.kr/" target="_blank" rel="noopener noreferrer">SECTOR event record <span class="outward" aria-hidden="true">↗</span></a></div></details>
     </section>
 
-    <section class="section" id="activities" aria-labelledby="activities-title">
-      <div class="section-heading"><h2 id="activities-title">Activities</h2><p></p></div>
+    <section class="section operations" id="operations" aria-labelledby="operations-title">
+      <div class="section-heading"><h2 id="operations-title">Inter-university CTF operations</h2></div>
+      <article class="activity-row" id="msg-operations">
+        <div class="activity-heading">
+          <p class="project-meta"><time datetime="2026-11-08">2026.11.08</time></p>
+          <h3 class="brand-title"><img class="operations-logo" src="assets/msg-2026-wordmark.webp" width="783" height="571" loading="lazy" alt="">MSG CTF 2026</h3>
+          <p>Platform PM and event operations</p>
+        </div>
+        <div class="activity-body"><p>I coordinated integration and operational checks across the development teams and helped run both competition tracks on event day</p>
+          <a class="record-link" href="#msgctf">Read the project case study <span aria-hidden="true">↑</span></a>
+        </div>
+      </article>
       <article class="activity-row" id="inc0gnito">
         <div class="activity-heading"><p class="project-meta">February ~ May 2026</p><h3 class="brand-title"><img class="brand-mark incognito-mark" src="assets/brands/incognito.png" alt="" width="460" height="460">INC0GNITO CTF</h3><p>Lead organizer / Challenge author</p></div>
         <div class="activity-body">
@@ -393,13 +550,47 @@
           <div class="link-set" role="group" aria-label="Related links"><div class="link-row"><a href="https://github.com/Incognito-CTF/incognito-ctf.github.io" target="_blank" rel="noopener noreferrer" aria-label="Incognito-CTF/incognito-ctf.github.io GitHub" title="Incognito-CTF/incognito-ctf.github.io GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>Code</span></a></div><div class="service-links" role="group" aria-label="Dreamhack"><span class="service-label"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16">Dreamhack</span><div class="link-row"><a href="https://dreamhack.io/ctf/792" target="_blank" rel="noopener noreferrer" aria-label="Qualifier / Dreamhack">Qualifier</a>
 <a href="https://dreamhack.io/ctf/814" target="_blank" rel="noopener noreferrer" aria-label="Finals / Dreamhack">Finals</a></div></div><div class="link-row"><a href="https://github.com/Incognito-CTF/incognito-ctf.github.io/blob/main/docs/final-plan.md" target="_blank" rel="noopener noreferrer" aria-label="Finals plan / Incognito-CTF/incognito-ctf.github.io GitHub" title="Incognito-CTF/incognito-ctf.github.io GitHub" class="github-link"><span>Finals plan</span></a>
 <a href="https://github.com/Incognito-CTF/incognito-ctf.github.io/blob/main/docs/finals-challenges.md" target="_blank" rel="noopener noreferrer" aria-label="Finals authorship / Incognito-CTF/incognito-ctf.github.io GitHub" title="Incognito-CTF/incognito-ctf.github.io GitHub" class="github-link"><span>Finals authorship</span></a></div></div>
-          <div class="authored-links"><span>Authored challenges</span><div class="link-set" role="group" aria-label="Related links"><div class="service-links" role="group" aria-label="Dreamhack"><span class="service-label"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16">Dreamhack</span><div class="link-row"><a href="https://dreamhack.io/wargame/challenges/2697" target="_blank" rel="noopener noreferrer" aria-label="edge-gate / Dreamhack">edge-gate</a>
-<a href="https://dreamhack.io/wargame/challenges/2698" target="_blank" rel="noopener noreferrer" aria-label="MJSEC Forge Console / Dreamhack">MJSEC Forge Console</a>
-<a href="https://dreamhack.io/wargame/challenges/2699" target="_blank" rel="noopener noreferrer" aria-label="INVISIBLE / Dreamhack">INVISIBLE</a>
-<a href="https://dreamhack.io/wargame/challenges/2956" target="_blank" rel="noopener noreferrer" aria-label="Checkmate Denied / Dreamhack">Checkmate Denied</a>
-<a href="https://dreamhack.io/wargame/challenges/2957" target="_blank" rel="noopener noreferrer" aria-label="RENJU-SWAP / Dreamhack">RENJU-SWAP</a></div></div></div></div>
         </div>
       </article>
+      <article class="activity-row" id="detail-msg-ctf">
+        <div class="activity-heading">
+          <p class="project-meta">2025</p>
+          <h3 class="brand-title"><img class="brand-mark" src="assets/brands/msgctf.png" width="42" height="42" loading="lazy" alt="">MSG CTF 2025</h3>
+          <p>Co-organizer · Platform developer</p>
+        </div>
+        <div class="activity-body"><p>I co-organized two competitions. Around 100 people from five university security clubs competed in 50 teams at the second event. I connected submissions, scoring, the scoreboard and Discord tools and contributed Web and MISC challenges</p>
+        <div class="link-set" role="group" aria-label="Related links"><div class="repository-links" role="group" aria-label="GitHub repositories"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/jongcoding/MSG_CTF_WEB" target="_blank" rel="noopener noreferrer" aria-label="Frontend / jongcoding/MSG_CTF_WEB GitHub" title="jongcoding/MSG_CTF_WEB GitHub" class="github-link"><span>Frontend</span></a>
+<a href="https://github.com/jongcoding/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="Backend / jongcoding/MSG_CTF_BACK GitHub" title="jongcoding/MSG_CTF_BACK GitHub" class="github-link"><span>Backend</span></a>
+<a href="https://github.com/MJSEC-MJU/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="Team backend / MJSEC-MJU/MSG_CTF_BACK GitHub" title="MJSEC-MJU/MSG_CTF_BACK GitHub" class="github-link"><span>Team backend</span></a>
+<a href="https://github.com/jongcoding/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="Discord Bot / jongcoding/MSG_DISCORDBOT GitHub" title="jongcoding/MSG_DISCORDBOT GitHub" class="github-link"><span>Discord Bot</span></a>
+<a href="https://github.com/MJSEC-MJU/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="Team Discord Bot / MJSEC-MJU/MSG_DISCORDBOT GitHub" title="MJSEC-MJU/MSG_DISCORDBOT GitHub" class="github-link"><span>Team Discord Bot</span></a>
+<a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM" target="_blank" rel="noopener noreferrer" aria-label="Challenge / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>Challenge</span></a></div></div><div class="reference-links"><div class="service-links" role="group" aria-label="Notion"><span class="service-label"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16">Notion</span><div class="link-row"><a href="https://plucky-ink-23c.notion.site/MSG_CTF_WEB-Project-1770f19c72be802e9358da5441dec400" target="_blank" rel="noopener noreferrer" aria-label="Project notes / Notion">Project notes</a>
+<a href="https://www.notion.so/2220f19c72be80c78e83e6f56ebefa63" target="_blank" rel="noopener noreferrer" aria-label="Second event notes / Notion">Second event notes</a></div></div><div class="link-row"><a href="https://discord.gg/2qRzrXjjxZ" target="_blank" rel="noopener noreferrer" aria-label="Discord" class="service-link"><img class="link-icon link-icon--discord" src="assets/brands/discord.svg" alt="" width="16" height="16"><span>Discord</span></a></div></div></div><details class="resource-details"><summary>Screenshots &amp; materials</summary><div class="link-row" aria-label="Related links"><a href="assets/msg-ctf-hero.png" target="_blank" rel="noopener noreferrer">Competition</a>
+<a href="assets/msg-ctf-rank.png" target="_blank" rel="noopener noreferrer">Results</a>
+<a href="assets/msg-ctf-discord.png" target="_blank" rel="noopener noreferrer">Discord operations</a>
+<a href="assets/msgctf-arch.png" target="_blank" rel="noopener noreferrer">Architecture</a>
+<a href="assets/msgctf-scoreboard.png" target="_blank" rel="noopener noreferrer">Scoreboard</a>
+<a href="assets/msgctf-bot.png" target="_blank" rel="noopener noreferrer">Bot screenshot</a></div></details></div>
+      </article>
+    </section>
+
+    <section class="section" id="activities" aria-labelledby="activities-title">
+      <div class="section-heading"><h2 id="activities-title">Activities</h2><p></p></div>
+      <article class="apex-record" id="apex">
+        <div class="apex-copy">
+          <img class="apex-mark" src="assets/competitions/apex.png" width="520" height="150" loading="lazy" alt="Allied Power Exercise">
+          <p class="activity-date"><time datetime="2026-09-14">2026.09.14</time> ~ <time datetime="2026-09-18">09.18</time></p>
+          <h3>APEX 2026</h3>
+          <p class="apex-role">RT&amp;GT participant</p>
+          <p>I took part in RT&amp;GT at Allied Power Exercise, an international cyber exercise held at COEX in Seoul</p>
+          <a class="record-link" href="https://cybersummit.kr/en/apex/introduction" target="_blank" rel="noopener noreferrer">Exercise overview <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="apex-photo">
+          <a data-view-media data-kind="image" data-title="APEX 2026 · RT&amp;GT" data-description="RT&amp;GT group photograph on the APEX 26 stage" href="assets/apex-2026-team.webp"><img src="assets/apex-2026-team.webp" width="1560" height="1141" loading="lazy" alt="RT&amp;GT participants together on the APEX 26 stage"></a>
+          <figcaption>RT&amp;GT group photograph · APEX 26</figcaption>
+        </figure>
+      </article>
+
       <article class="activity-row" id="mjsec">
         <div class="activity-heading"><p class="project-meta">Founded in 2024</p><h3 class="brand-title"><svg class="brand-mark mjsec-mark" viewBox="96 96 320 320" width="42" height="42" aria-hidden="true" focusable="false"><image href="assets/brands/mjsec.png" width="512" height="512"/></svg><span>MJSEC</span></h3><p>Founder / First president</p></div>
         <div class="activity-body">
@@ -411,8 +602,46 @@
         </div>
       </article>
     </section>
-<section class="section" id="archive" aria-labelledby="archive-title">
-      <div class="section-heading"><h2 id="archive-title">More projects</h2><p></p></div>
+    <section class="section teaching" id="teaching" aria-labelledby="teaching-title">
+      <div class="section-heading"><h2 id="teaching-title">Teaching</h2></div>
+      <article class="teaching-entry" id="smart-city">
+        <time datetime="2026-10-12">2026.10.12</time>
+        <div><h3>Smart City Web Vulnerability Assessment</h3>
+          <p>Instructor for the second session on web vulnerability assessment</p>
+        </div>
+      </article>
+    </section>
+    <section class="section" id="achievements" aria-labelledby="awards-title">
+      <div class="section-heading"><h2 id="awards-title">Awards &amp; competitions</h2><p></p></div>
+      <div class="competition-highlights">
+      <article id="defcon34">
+        <div class="record-brand defcon-mark"><img src="assets/competitions/defcon-wordmark.png" alt="" width="300" height="51" loading="lazy"></div>
+        <p class="eyebrow">2026</p>
+        <h3>DEF CON 34 <span>CTF Finals</span></h3>
+        <p>Competed in the finals with The Seoul Sauna Shogunate</p>
+        <p class="highlight-note">7th in the qualifier / 8,641 points</p>
+        <div class="link-row" aria-label="Related links"><a href="https://ctftime.org/event/3205/" target="_blank" rel="noopener noreferrer" aria-label="Qualifier results / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>Qualifier results</span></a>
+<a href="https://defcon.org/html/links/dc-ctf.html" target="_blank" rel="noopener noreferrer">DEF CON CTF</a></div>
+      </article>
+      <article class="rubiya-record"><h3 class="rubiya-mark"><img src="assets/competitions/rubiyalab-wordmark.svg" alt="RubiyaLab" width="205" height="57" loading="lazy"></h3><p class="rubiya-joined">Joined in 2026</p><p>UofTCTF 2026, 8th place / 0xL4ugh CTF v5, 4th place<br> Also competed in 0xFUN CTF 2026</p><div class="link-row" aria-label="Related links"><a href="https://ctftime.org/team/303159/" target="_blank" rel="noopener noreferrer" aria-label="Team results / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>Team results</span></a>
+<a href="https://rubiyalab.team/" target="_blank" rel="noopener noreferrer">Team website</a></div></article>
+      </div>
+      <div class="awards-grid">
+        <article><p class="project-meta">2025 / Individual</p><div class="record-brand"><img src="assets/competitions/gamgyul.webp" alt="" width="384" height="92" loading="lazy"></div><h3>Gamgyul CTF</h3><p class="award-result">1st place</p><p>156 participants</p><div class="link-row" aria-label="Related links"><a href="https://dreamhack.io/ctf/766" target="_blank" rel="noopener noreferrer" aria-label="Competition record / Dreamhack" class="service-link"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16"><span>Competition record</span></a></div></article>
+        <article><p class="project-meta">2025 / Web</p><div class="record-brand"><img src="assets/competitions/uranus.webp" alt="" width="360" height="119" loading="lazy"></div><h3>SPACE WAR URANUS</h3><p class="award-result">1st place</p><p>Individual Web category</p><div class="link-row" aria-label="Related links"><a href="https://ialleejy.tistory.com/54" target="_blank" rel="noopener noreferrer" aria-label="Write-up / Tistory" class="service-link"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16"><span>Write-up</span></a>
+<a href="assets/ctf-uranus-web.png" target="_blank" rel="noopener noreferrer">Web result</a>
+<a href="assets/ctf-uranus-rank.png" target="_blank" rel="noopener noreferrer">Scoreboard</a></div></article>
+        <article><p class="project-meta">2023 / Intelligence Command</p><h3>Security Competition</h3><p class="award-result">Excellence Award</p><p>Security tooling &amp; policy proposal</p><div class="link-row" aria-label="Related links"><a href="assets/award.png" target="_blank" rel="noopener noreferrer">Award record</a></div></article>
+      </div>
+      <div class="writeups"><h3>More competition write-ups</h3><div class="link-set" role="group" aria-label="Related links"><div class="service-links" role="group" aria-label="Tistory"><span class="service-label"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16">Tistory</span><div class="link-row"><a href="https://ialleejy.tistory.com/55" target="_blank" rel="noopener noreferrer" aria-label="CCE 2025 / Tistory">CCE 2025</a>
+<a href="https://ialleejy.tistory.com/49" target="_blank" rel="noopener noreferrer" aria-label="HACKTHEON 2025 / Tistory">HACKTHEON 2025</a>
+<a href="https://ialleejy.tistory.com/11" target="_blank" rel="noopener noreferrer" aria-label="LG U+ 2024 / Tistory">LG U+ 2024</a></div></div></div></div>
+      <p class="participation-note">Also competed / WhiteHat School CTF 2025, FIESTA 2024, CCE general division 2024 &amp; 2025, CCE public sector division 2022 &amp; 2023</p>
+    </section>
+
+    <section class="section archive-section" id="archive" aria-labelledby="archive-title">
+      <details class="archive-disclosure">
+        <summary><h2 id="archive-title">More projects</h2><span class="archive-count">6 projects</span></summary>
       <article class="archive-row" id="tokencat">
       <p class="archive-year">2026</p>
       <div class="archive-copy"><h3>TokenCat</h3><p>A Windows desktop widget for Claude and Codex usage limits</p><p class="archive-role">Electron / Multiple profiles / Adaptive layouts / Automatic updates</p><div class="link-row" aria-label="Related links"><a href="https://github.com/jongcoding/TokenCat" target="_blank" rel="noopener noreferrer" aria-label="jongcoding/TokenCat GitHub" title="jongcoding/TokenCat GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>Code</span></a>
@@ -420,22 +649,6 @@
     </article><article class="archive-row" id="watchdog">
       <p class="archive-year">2026</p>
       <div class="archive-copy"><h3>Watchdog</h3><p>A security research workflow project for managing runs and findings</p><p class="archive-role">Run and finding models / API contracts / CI validation</p><div class="link-row" aria-label="Related links"><a href="https://github.com/WATCHDOG-INCOGNITO/watchdog" target="_blank" rel="noopener noreferrer" aria-label="WATCHDOG-INCOGNITO/watchdog GitHub" title="WATCHDOG-INCOGNITO/watchdog GitHub" class="github-link github-link--primary"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16"><span>Code</span></a></div></div>
-    </article><article class="archive-row" id="detail-msg-ctf">
-      <p class="archive-year">2025</p>
-      <div class="archive-copy"><h3>MSG CTF</h3><p>A competition platform connecting submissions, scoring, leaderboards and Discord tools<br> Co-organized two events in 2025, with five university security clubs and about 100 participants across 50 teams in the second event</p><p class="archive-role">Platform development and integration / Competition operations / Web &amp; MISC challenges</p><div class="link-set" role="group" aria-label="Related links"><div class="repository-links" role="group" aria-label="GitHub repositories"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/jongcoding/MSG_CTF_WEB" target="_blank" rel="noopener noreferrer" aria-label="Frontend / jongcoding/MSG_CTF_WEB GitHub" title="jongcoding/MSG_CTF_WEB GitHub" class="github-link"><span>Frontend</span></a>
-<a href="https://github.com/jongcoding/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="Backend / jongcoding/MSG_CTF_BACK GitHub" title="jongcoding/MSG_CTF_BACK GitHub" class="github-link"><span>Backend</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_BACK" target="_blank" rel="noopener noreferrer" aria-label="Team backend / MJSEC-MJU/MSG_CTF_BACK GitHub" title="MJSEC-MJU/MSG_CTF_BACK GitHub" class="github-link"><span>Team backend</span></a>
-<a href="https://github.com/jongcoding/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="Discord Bot / jongcoding/MSG_DISCORDBOT GitHub" title="jongcoding/MSG_DISCORDBOT GitHub" class="github-link"><span>Discord Bot</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_DISCORDBOT" target="_blank" rel="noopener noreferrer" aria-label="Team Discord Bot / MJSEC-MJU/MSG_DISCORDBOT GitHub" title="MJSEC-MJU/MSG_DISCORDBOT GitHub" class="github-link"><span>Team Discord Bot</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM" target="_blank" rel="noopener noreferrer" aria-label="Challenge / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>Challenge</span></a></div></div><div class="reference-links"><div class="service-links" role="group" aria-label="Notion"><span class="service-label"><img class="link-icon link-icon--notion" src="assets/brands/notion.png" alt="" width="16" height="16">Notion</span><div class="link-row"><a href="https://plucky-ink-23c.notion.site/MSG_CTF_WEB-Project-1770f19c72be802e9358da5441dec400" target="_blank" rel="noopener noreferrer" aria-label="Project notes / Notion">Project notes</a>
-<a href="https://www.notion.so/2220f19c72be80c78e83e6f56ebefa63" target="_blank" rel="noopener noreferrer" aria-label="Second event notes / Notion">Second event notes</a></div></div><div class="link-row"><a href="https://discord.gg/2qRzrXjjxZ" target="_blank" rel="noopener noreferrer" aria-label="Discord" class="service-link"><img class="link-icon link-icon--discord" src="assets/brands/discord.svg" alt="" width="16" height="16"><span>Discord</span></a></div></div></div><div class="authored-links"><span>Authored challenges</span><div class="link-row" aria-label="Related links"><a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM/tree/main/jmt" target="_blank" rel="noopener noreferrer" aria-label="jmt / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>jmt</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_PROBLEM/tree/main/django_session" target="_blank" rel="noopener noreferrer" aria-label="django_session / MJSEC-MJU/MSG_CTF_PROBLEM GitHub" title="MJSEC-MJU/MSG_CTF_PROBLEM GitHub" class="github-link"><span>django_session</span></a>
-<a href="https://github.com/MJSEC-MJU/MSG_CTF_WARGAME/tree/main/MISC" target="_blank" rel="noopener noreferrer" aria-label="Second event MISC / MJSEC-MJU/MSG_CTF_WARGAME GitHub" title="MJSEC-MJU/MSG_CTF_WARGAME GitHub" class="github-link"><span>Second event MISC</span></a></div></div><details class="resource-details"><summary>Screenshots &amp; materials</summary><div class="link-row" aria-label="Related links"><a href="assets/msg-ctf-hero.png" target="_blank" rel="noopener noreferrer">Competition</a>
-<a href="assets/msg-ctf-rank.png" target="_blank" rel="noopener noreferrer">Results</a>
-<a href="assets/msg-ctf-discord.png" target="_blank" rel="noopener noreferrer">Discord operations</a>
-<a href="assets/msgctf-arch.png" target="_blank" rel="noopener noreferrer">Architecture</a>
-<a href="assets/msgctf-scoreboard.png" target="_blank" rel="noopener noreferrer">Scoreboard</a>
-<a href="assets/msgctf-bot.png" target="_blank" rel="noopener noreferrer">Bot screenshot</a></div></details></div>
     </article><article class="archive-row" id="detail-mjsec">
       <p class="archive-year">2025</p>
       <div class="archive-copy"><h3><span class="brand-title"><svg class="brand-mark mjsec-mark" viewBox="96 96 320 320" width="42" height="42" aria-hidden="true" focusable="false"><image href="assets/brands/mjsec.png" width="512" height="512"/></svg><span>MJSEC Homepage &amp; LMS</span></span></h3><p>A club website and deployment environment for a learning management service</p><p class="archive-role">Project management / React &amp; Vite / Automated deployment / Security checks</p><div class="link-set" role="group" aria-label="Related links"><div class="repository-links" role="group" aria-label="GitHub repositories"><span class="repository-label"><img class="link-icon" src="assets/brands/github.svg" alt="" width="16" height="16">GitHub</span><div class="link-row"><a href="https://github.com/MJSEC-MJU/MJSEC_LMS_FRONT" target="_blank" rel="noopener noreferrer" aria-label="Homepage / MJSEC-MJU/MJSEC_LMS_FRONT GitHub" title="MJSEC-MJU/MJSEC_LMS_FRONT GitHub" class="github-link"><span>Homepage</span></a>
@@ -461,22 +674,10 @@
 <a href="assets/deldevtool-registry.png" target="_blank" rel="noopener noreferrer">Policy settings</a>
 <a href="assets/deldevtool-exe.png" target="_blank" rel="noopener noreferrer">Distribution</a></div></details></div>
     </article>
-    </section><section class="section" id="achievements" aria-labelledby="awards-title">
-      <div class="section-heading"><h2 id="awards-title">Awards &amp; competitions</h2><p></p></div>
-      <div class="team-record"><div><h3>RubiyaLab</h3><p>Joined in 2026</p></div><div><p>UofTCTF 2026, 8th place / 0xL4ugh CTF v5, 4th place<br> Also competed in 0xFUN CTF 2026</p><div class="link-row" aria-label="Related links"><a href="https://ctftime.org/team/303159/" target="_blank" rel="noopener noreferrer" aria-label="Team results / CTFtime" class="service-link"><img class="link-icon link-icon--ctftime" src="assets/brands/ctftime.png" alt="" width="16" height="16"><span>Team results</span></a>
-<a href="https://rubiyalab.team/" target="_blank" rel="noopener noreferrer">Team website</a></div></div></div>
-      <div class="awards-grid">
-        <article><p class="project-meta">2025 / Individual</p><h3>Gamgyul CTF</h3><p class="award-result">1st place</p><p>156 participants</p><div class="link-row" aria-label="Related links"><a href="https://dreamhack.io/ctf/766" target="_blank" rel="noopener noreferrer" aria-label="Competition record / Dreamhack" class="service-link"><img class="link-icon link-icon--dreamhack" src="assets/brands/dreamhack.png" alt="" width="16" height="16"><span>Competition record</span></a></div></article>
-        <article><p class="project-meta">2025 / Web</p><h3>SPACE WAR URANUS</h3><p class="award-result">1st place</p><p>Individual Web category</p><div class="link-row" aria-label="Related links"><a href="https://ialleejy.tistory.com/54" target="_blank" rel="noopener noreferrer" aria-label="Write-up / Tistory" class="service-link"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16"><span>Write-up</span></a>
-<a href="assets/ctf-uranus-web.png" target="_blank" rel="noopener noreferrer">Web result</a>
-<a href="assets/ctf-uranus-rank.png" target="_blank" rel="noopener noreferrer">Scoreboard</a></div></article>
-        <article><p class="project-meta">2023 / Intelligence Command</p><h3>Security Competition</h3><p class="award-result">Excellence Award</p><p>Security tooling &amp; policy proposal</p><div class="link-row" aria-label="Related links"><a href="assets/award.png" target="_blank" rel="noopener noreferrer">Award record</a></div></article>
-      </div>
-      <div class="writeups"><h3>More competition write-ups</h3><div class="link-set" role="group" aria-label="Related links"><div class="service-links" role="group" aria-label="Tistory"><span class="service-label"><img class="link-icon link-icon--tistory" src="assets/brands/tistory.svg" alt="" width="16" height="16">Tistory</span><div class="link-row"><a href="https://ialleejy.tistory.com/55" target="_blank" rel="noopener noreferrer" aria-label="CCE 2025 / Tistory">CCE 2025</a>
-<a href="https://ialleejy.tistory.com/49" target="_blank" rel="noopener noreferrer" aria-label="HACKTHEON 2025 / Tistory">HACKTHEON 2025</a>
-<a href="https://ialleejy.tistory.com/11" target="_blank" rel="noopener noreferrer" aria-label="LG U+ 2024 / Tistory">LG U+ 2024</a></div></div></div></div>
-      <p class="participation-note">Also competed / WhiteHat School CTF 2025, FIESTA 2024, CCE general division 2024 &amp; 2025, CCE public sector division 2022 &amp; 2023</p>
-    </section><section class="section" id="about" aria-labelledby="about-title">
+      </details>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
       <div class="section-heading"><h2 id="about-title">Background</h2><p></p></div>
       <div class="about-grid">
         <dl class="education" id="education">
@@ -511,6 +712,10 @@
 <a href="mailto:ialleejy@gmail.com" aria-label="Email / ialleejy@gmail.com" class="service-link"><img class="link-icon link-icon--mail" src="assets/brands/mail.svg" alt="" width="16" height="16"><span>Email</span></a></div>
     </section>
   </main>
-  <footer class="wrap site-footer"><span>© 2026 ialleejy</span><span>Updated September 2026</span><a href="#top">Back to top ↑</a></footer>
+  <dialog class="media-dialog" aria-labelledby="media-title" aria-describedby="media-caption">
+    <div class="viewer-head"><h2 id="media-title"></h2><button class="viewer-close" type="button">Close <span aria-hidden="true">×</span></button></div>
+    <div class="viewer-content"></div><p id="media-caption"></p>
+  </dialog>
+  <footer class="wrap site-footer"><span>© 2026 ialleejy</span><span>Updated November 2026</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

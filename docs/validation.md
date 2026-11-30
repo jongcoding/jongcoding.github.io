@@ -1,5 +1,18 @@
 # Validation
 
+## November 2026 portfolio
+
+Checked the English and Korean pages in Chromium on 30 November 2026 at widths of 320, 390, 600, 720, 768, 820, 940, 1024, 1280 and 1440 pixels.
+
+- Verified local destinations, image decoding, IDs, section links, fonts and horizontal layout. All 20 layouts completed without page errors or failed local responses.
+- Verified the original portrait and general profile. Opened the Demo Labs stage photograph, both MSG event photographs and the APEX group photograph, including dismissal and return of keyboard focus.
+- Observed the MSG opening start automatically on desktop and mobile, pause offscreen, complete the ten-leaf logo and clockwise board reveal, stay on the final board after scrolling back, replay and skip. Reduced-motion mode automatically shows the still board. With JavaScript disabled the link opens the board image directly.
+- Checked mobile navigation and language switching at the same section. The provisioning link opens the architecture disclosure at the deployment scene. The six supplementary projects are collapsed after Awards. The 2025 MSG CTF operations record keeps all 15 of its previous supporting links.
+- Confirmed that all six ENKI events share one table on desktop and mobile. Each date sits beside its competition stage in the schedule column. CODEGATE credits Web for both stages. SECTOR and ACDC show the authoring dates and the competition dates. Inter-university operations, Teaching and Activities each have their own section.
+- Searched pages, metadata and current source notes for the supplied private challenge titles. Replaced the older screenshots of the event credits and work experience.
+
+## September review history
+
 28 September 2026 / Local Chromium through Playwright CLI / Python static HTTP server on loopback
 
 ## Final spacing and link finish / 29 September 2026
